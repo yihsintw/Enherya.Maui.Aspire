@@ -1,0 +1,448 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Enherya.Maui</name>
+    </assembly>
+    <members>
+        <member name="F:Enherya.Maui.App.ExecLocation">
+            <summary>
+            App用在什麼地方?診內/診外
+            </summary>
+        </member>
+        <member name="F:Enherya.Maui.App.appSetting">
+            <summary>
+            保存App設定值
+            </summary>
+        </member>
+        <member name="F:Enherya.Maui.App.UserLoginInfo">
+            <summary>
+            目前登入者的使用者資訊
+            </summary>
+        </member>
+        <member name="T:Enherya.Maui.UserControl.Signature.ucSignaturePad">
+            <inheritdoc/>
+        </member>
+        <member name="F:Enherya.Maui.UserControl.Signature.ucSignaturePad.drawPadCommand">
+            <summary>The backing field for <see cref="P:Enherya.Maui.UserControl.Signature.ucSignaturePad.DrawPadCommand"/>.</summary>
+        </member>
+        <member name="P:Enherya.Maui.UserControl.Signature.ucSignaturePad.DrawPadCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:Enherya.Maui.UserControl.Signature.ucSignaturePad.DrawPad"/>.</summary>
+        </member>
+        <member name="T:Enherya.Maui.PageModels.AppShellViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="F:Enherya.Maui.PageModels.AppShellViewModel.signOutCommand">
+            <summary>The backing field for <see cref="P:Enherya.Maui.PageModels.AppShellViewModel.SignOutCommand"/>.</summary>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.AppShellViewModel.SignOutCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:Enherya.Maui.PageModels.AppShellViewModel.SignOut"/>.</summary>
+        </member>
+        <member name="F:Enherya.Maui.PageModels.AppShellViewModel.navHomeCommand">
+            <summary>The backing field for <see cref="P:Enherya.Maui.PageModels.AppShellViewModel.NavHomeCommand"/>.</summary>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.AppShellViewModel.NavHomeCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:Enherya.Maui.PageModels.AppShellViewModel.NavHome"/>.</summary>
+        </member>
+        <member name="T:Enherya.Maui.PageModels.BaseViewModel">
+            <inheritdoc/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.BaseViewModel.IsBusy">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.BaseViewModel._isBusy"/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.BaseViewModel.Title">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.BaseViewModel._title"/>
+        </member>
+        <member name="T:Enherya.Maui.PageModels.DocWebViewerViewModel">
+            <inheritdoc/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.DocWebViewerViewModel.PdfSource">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.DocWebViewerViewModel._pdfSource"/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.DocWebViewerViewModel.PdfDocumentStream">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.DocWebViewerViewModel._pdfDocumentStream"/>
+        </member>
+        <member name="T:Enherya.Maui.PageModels.LoginPageViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.LoginPageViewModel.UserName">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.LoginPageViewModel._userName"/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.LoginPageViewModel.UserPassword">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.LoginPageViewModel._userPassword"/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.LoginPageViewModel.AppLocation">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.LoginPageViewModel._appLocation"/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.LoginPageViewModel.ExecLocation">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.LoginPageViewModel._execLocation"/>
+        </member>
+        <member name="F:Enherya.Maui.PageModels.LoginPageViewModel.loginCommand">
+            <summary>The backing field for <see cref="P:Enherya.Maui.PageModels.LoginPageViewModel.LoginCommand"/>.</summary>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.LoginPageViewModel.LoginCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:Enherya.Maui.PageModels.LoginPageViewModel.Login(Microsoft.Maui.Controls.Picker)"/>.</summary>
+        </member>
+        <member name="T:Enherya.Maui.PageModels.MedEduFormViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.MedEduFormViewModel.MedEduFormList">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.MedEduFormViewModel._medEduFormList"/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.MedEduFormViewModel.MedEduObj">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.MedEduFormViewModel._medEduObj"/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.MedEduFormViewModel.MedEduId">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.MedEduFormViewModel._medEduId"/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.MedEduFormViewModel.DataGridSelectedItems">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.MedEduFormViewModel._dataGridSelectedItems"/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.MedEduFormViewModel.FormTypeImage">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.MedEduFormViewModel._formTypeImage"/>
+        </member>
+        <member name="F:Enherya.Maui.PageModels.MedEduFormViewModel.cellTappedCommand">
+            <summary>The backing field for <see cref="P:Enherya.Maui.PageModels.MedEduFormViewModel.CellTappedCommand"/>.</summary>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.MedEduFormViewModel.CellTappedCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand`1"/> instance wrapping <see cref="M:Enherya.Maui.PageModels.MedEduFormViewModel.CellTapped(Syncfusion.Maui.DataGrid.DataGridCellTappedEventArgs)"/>.</summary>
+        </member>
+        <member name="F:Enherya.Maui.PageModels.MedEduFormViewModel.viewImageCommand">
+            <summary>The backing field for <see cref="P:Enherya.Maui.PageModels.MedEduFormViewModel.ViewImageCommand"/>.</summary>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.MedEduFormViewModel.ViewImageCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand`1"/> instance wrapping <see cref="M:Enherya.Maui.PageModels.MedEduFormViewModel.ViewImage(System.Object)"/>.</summary>
+        </member>
+        <member name="T:Enherya.Maui.PageModels.MedEduViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.MedEduViewModel.MedEduList">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.MedEduViewModel._medEduList"/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.MedEduViewModel.DateFrom">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.MedEduViewModel._dateFrom"/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.MedEduViewModel.DateEnd">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.MedEduViewModel._dateEnd"/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.MedEduViewModel.DataGridSelectedItems">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.MedEduViewModel._dataGridSelectedItems"/>
+        </member>
+        <member name="F:Enherya.Maui.PageModels.MedEduViewModel.searchMedEduCommand">
+            <summary>The backing field for <see cref="P:Enherya.Maui.PageModels.MedEduViewModel.SearchMedEduCommand"/>.</summary>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.MedEduViewModel.SearchMedEduCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:Enherya.Maui.PageModels.MedEduViewModel.SearchMedEdu"/>.</summary>
+        </member>
+        <member name="F:Enherya.Maui.PageModels.MedEduViewModel.cellTappedCommand">
+            <summary>The backing field for <see cref="P:Enherya.Maui.PageModels.MedEduViewModel.CellTappedCommand"/>.</summary>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.MedEduViewModel.CellTappedCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand`1"/> instance wrapping <see cref="M:Enherya.Maui.PageModels.MedEduViewModel.CellTapped(Syncfusion.Maui.DataGrid.DataGridCellTappedEventArgs)"/>.</summary>
+        </member>
+        <member name="T:Enherya.Maui.PageModels.PdfViewerViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.PdfViewerViewModel.PdfSource">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.PdfViewerViewModel._pdfSource"/>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.PdfViewerViewModel.PdfDocumentStream">
+            <inheritdoc cref="F:Enherya.Maui.PageModels.PdfViewerViewModel._pdfDocumentStream"/>
+        </member>
+        <member name="F:Enherya.Maui.PageModels.PdfViewerViewModel.printDocumentCommand">
+            <summary>The backing field for <see cref="P:Enherya.Maui.PageModels.PdfViewerViewModel.PrintDocumentCommand"/>.</summary>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.PdfViewerViewModel.PrintDocumentCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:Enherya.Maui.PageModels.PdfViewerViewModel.PrintDocument"/>.</summary>
+        </member>
+        <member name="F:Enherya.Maui.PageModels.PdfViewerViewModel.reloadDocumentCommand">
+            <summary>The backing field for <see cref="P:Enherya.Maui.PageModels.PdfViewerViewModel.ReloadDocumentCommand"/>.</summary>
+        </member>
+        <member name="P:Enherya.Maui.PageModels.PdfViewerViewModel.ReloadDocumentCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:Enherya.Maui.PageModels.PdfViewerViewModel.ReloadDocument"/>.</summary>
+        </member>
+        <member name="T:Enherya.Maui.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+        <member name="T:FileService">
+            <summary>
+            Provides the functionality to open and save PDF files. 
+            </summary>
+        </member>
+        <member name="M:FileService.OpenFile(System.String)">
+            <summary>
+            Shows a file picker and lets the user choose the required PDF file. 
+            </summary>
+            <returns>The data of the PDF file that is chosen by the user.</returns>
+        </member>
+        <member name="M:FileService.SaveAsAsync(System.String,System.IO.Stream)">
+            <summary>
+            Saves the PDF stream with given file name using platform specific file saving APIs. 
+            </summary>
+            <param name="fileName">The file name with which the PDF needs to be saved.</param>
+            <param name="fileStream">The stream of the PDF to be saved.</param>
+            <returns></returns>
+        </member>
+        <member name="M:FileService.WriteStream(System.IO.Stream,System.String)">
+            <summary>
+            Writes the given stream to the specified file path.
+            </summary>
+            <param name="stream">The stream of the PDF file to be written.</param>
+            <param name="filePath">The file path to which the PDF file needs to be written.</param>
+            <returns></returns>
+        </member>
+        <member name="T:PdfFileData">
+            <summary>
+            Represents the data of the PDF file that is to be loaded to the PDF viewer.
+            </summary>
+        </member>
+        <member name="P:PdfFileData.FileName">
+            <summary>
+            File name of the PDF with extension
+            </summary>
+        </member>
+        <member name="P:PdfFileData.Stream">
+            <summary>
+            The stream read from the PDF file.
+            </summary>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Button.TextColorTo(Microsoft.Maui.Controls.Button,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_DatePicker.TextColorTo(Microsoft.Maui.Controls.DatePicker,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Editor.TextColorTo(Microsoft.Maui.Controls.Editor,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Entry.TextColorTo(Microsoft.Maui.Controls.Entry,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_InputView.TextColorTo(Microsoft.Maui.Controls.InputView,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Label.TextColorTo(Microsoft.Maui.Controls.Label,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Picker.TextColorTo(Microsoft.Maui.Controls.Picker,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_RadioButton.TextColorTo(Microsoft.Maui.Controls.RadioButton,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_SearchBar.TextColorTo(Microsoft.Maui.Controls.SearchBar,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_TimePicker.TextColorTo(Microsoft.Maui.Controls.TimePicker,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsBusy">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsBusy" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Title">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Title" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.PdfSource">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "PdfSource" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.PdfDocumentStream">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "PdfDocumentStream" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.UserName">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "UserName" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.UserPassword">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "UserPassword" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.AppLocation">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "AppLocation" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.ExecLocation">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "ExecLocation" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.MedEduFormList">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "MedEduFormList" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.MedEduObj">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "MedEduObj" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.MedEduId">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "MedEduId" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.DataGridSelectedItems">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "DataGridSelectedItems" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.FormTypeImage">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "FormTypeImage" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.MedEduList">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "MedEduList" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.DateFrom">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "DateFrom" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.DateEnd">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "DateEnd" generated properties.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsBusy">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsBusy" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Title">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Title" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.PdfSource">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "PdfSource" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.PdfDocumentStream">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "PdfDocumentStream" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.UserName">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "UserName" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.UserPassword">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "UserPassword" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.AppLocation">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "AppLocation" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.ExecLocation">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "ExecLocation" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.MedEduFormList">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "MedEduFormList" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.MedEduObj">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "MedEduObj" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.MedEduId">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "MedEduId" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.DataGridSelectedItems">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "DataGridSelectedItems" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.FormTypeImage">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "FormTypeImage" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.MedEduList">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "MedEduList" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.DateFrom">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "DateFrom" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.DateEnd">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "DateEnd" generated properties.</summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>UIAppFonts</key>
+  <array>
+	<string>Boogaloo.ttf</string>
+	<string>brandsregular.otf</string>
+	<string>FluentUI.cs</string>
+	<string>freeregular.otf</string>
+	<string>freesolid.otf</string>
+	<string>Handlee.ttf</string>
+	<string>ionicons.ttf</string>
+	<string>KaushanScript.ttf</string>
+	<string>MauiMaterialAssets.ttf</string>
+	<string>OpenSans-Regular.ttf</string>
+	<string>OpenSans-Semibold.ttf</string>
+	<string>PinyonScript.ttf</string>
+  </array>
+
+</dict>
+</plist>

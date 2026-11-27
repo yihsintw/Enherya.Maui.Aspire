@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Enherya.Maui.Pages.MedEduFormPage"
+             xmlns:viewmodel="clr-namespace:Enherya.Maui.PageModels"
+             xmlns:models="clr-namespace:Enherya.Maui.Models"
+             xmlns:sfgrid="clr-namespace:Syncfusion.Maui.DataGrid;assembly=Syncfusion.Maui.DataGrid"         
+             NavigatedTo="ContentPage_NavigatedTo" Loaded="ContentPage_Loaded"
+             Title="表單/影片清單" 
+             >
+    <ContentPage.BindingContext>
+        <viewmodel:MedEduFormViewModel/>
+    </ContentPage.BindingContext>
+    <ContentPage.Resources>
+        <OnPlatform x:Key="margin" x:TypeArguments="Thickness">
+            <On Platform="WinUI,MacCatalyst" Value="-4"/>
+        </OnPlatform>
+        <Color x:Key="lightThemeColor">#66C4D4FD</Color>
+        <Color x:Key="darkThemeColor">#661849A9</Color>
+        <Color x:Key="headerLightThemeColor">#C4D4FD</Color>
+        <Color x:Key="headerDarkThemeColor">#1849A9</Color>
+
+        <Style TargetType="Label" x:Key="CellLabelSize16">
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="VerticalOptions" Value="Center"/>
+        </Style>
+
+        <Style TargetType="Label" x:Key="HeaderLabelSize16">
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="VerticalOptions" Value="Center"/>
+        </Style>
+
+        <Style TargetType="sfgrid:DataGridHeaderRow">
+            <Setter Property="Background"
+        Value="{AppThemeBinding Light={StaticResource headerLightThemeColor}, Dark={StaticResource headerDarkThemeColor}}" />
+        </Style>
+        <Style TargetType="sfgrid:DataGridHeaderCell">
+            <Setter Property="FontFamily"
+        Value="Roboto-Medium" />
+            <Setter Property="FontSize"
+        Value="18" />
+        </Style>
+        <Style TargetType="sfgrid:DataGridCell">
+            <Setter Property="FontSize"
+        Value="18" />
+        </Style>
+
+    </ContentPage.Resources>
+    <VerticalStackLayout VerticalOptions="Fill">
+
+        <!--<Button Text="{Binding MedEduObj.CustName}"  />-->
+        <Frame HeightRequest="80" Margin="10,10,10,10" 
+               WidthRequest="500"  HorizontalOptions="Fill"
+               CornerRadius="10" BorderColor="Black">
+            <HorizontalStackLayout HorizontalOptions="Center">
+                <Label Text="{Binding MedEduObj.CustName}" FontSize="Medium" HorizontalOptions="Center"  VerticalOptions="End"/>
+                <Label Text="執行日期:" Margin="30,0,0,0" VerticalOptions="End" FontSize="Small"/>
+                <Label Text="{Binding MedEduObj.ExecDate}" VerticalOptions="End"  FontSize="Small"/>
+            </HorizontalStackLayout>
+
+        </Frame>
+        <HorizontalStackLayout>
+            <Grid ColumnDefinitions="120,150,120,*" HorizontalOptions="Center">
+                <!--<Label Text="客戶:" FontSize="Small" />
+                <Label Grid.Column="1" Text="{Binding MedEduObj.CustName}"  FontSize="Small"/>-->
+                <Label Grid.Column="0" Text="療程代碼:"  FontSize="Small"/>
+                <Label Grid.Column="1" Text="{Binding MedEduObj.HealDetailNo}"  FontSize="Small"/>
+                <Label Grid.Column="2" Text="療程項目:"  FontSize="Small"/>
+                <Label Grid.Column="3" Text="{Binding MedEduObj.ItemName}" FontSize="Small" />
+            </Grid>
+        </HorizontalStackLayout>
+
+        <!--<HorizontalStackLayout>
+            <Image WidthRequest="25" Source="https://cdn4.iconfinder.com/data/icons/logos-brands-5/24/micro-dot-blog-512.png" />
+            <Label TextColor="Black" Text="衛教訓練" FontSize="16" VerticalOptions="Center"  Margin="5,0,0,0" FontAttributes="Bold" />
+        </HorizontalStackLayout>-->
+
+        <!--<Frame HeightRequest="30">
+            --><!--<HorizontalStackLayout>
+                <Label Text="AA" TextColor="Black" />
+                <Image Source="https://cdn4.iconfinder.com/data/icons/logos-and-brands/512/27_Pdf_File_Type_Adobe_logo_logos-512.png"  />
+                
+            </HorizontalStackLayout>--><!--
+
+        </Frame>-->
+        <sfgrid:SfDataGrid x:Name="dataGrid"
+                    Margin="{StaticResource margin}"
+                    AutoGenerateColumnsMode="None"
+                    RowHeight="60"
+                    HorizontalScrollBarVisibility="Always"
+                    VerticalScrollBarVisibility="Always"
+                    ItemsSource="{Binding MedEduFormList}"
+                    HeaderRowHeight="52"
+                    SelectionMode="Single" 
+                    NavigationMode="Row" 
+                    SelectedRows="{Binding DataGridSelectedItems}"
+                    CellTappedCommand="{Binding CellTappedCommand}"
+                    ColumnWidthMode="Fill" 
+                    VerticalOptions="Fill"
+                           
+                           >
+            <sfgrid:SfDataGrid.DefaultStyle>
+                <sfgrid:DataGridStyle AlternateRowBackground="{AppThemeBinding Light={StaticResource lightThemeColor}, Dark={StaticResource darkThemeColor}}"></sfgrid:DataGridStyle>
+            </sfgrid:SfDataGrid.DefaultStyle>
+
+
+            <sfgrid:SfDataGrid.Columns>
+                <sfgrid:DataGridTemplateColumn HeaderTextAlignment="Start" ColumnWidthMode="FitByHeader"  
+                                               MinimumWidth="20"   ToolTipProperties.Text="類型"
+                                               HeaderText="" Width="80">
+                    <sfgrid:DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                                <Image WidthRequest="35" Source="{Binding FormTypeImageUrl, Mode=OneWay}" />
+                            </StackLayout>
+
+                        </DataTemplate>
+                    </sfgrid:DataGridTemplateColumn.CellTemplate>
+                </sfgrid:DataGridTemplateColumn>
+
+
+
+
+                <sfgrid:DataGridTemplateColumn HeaderText="表格/影片編號" ColumnWidthMode="FitByCell" Width="150">
+                    <sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                        <DataTemplate>
+                            <Label Text="表格/影片編號" Style="{StaticResource HeaderLabelSize16}" />
+                        </DataTemplate>
+                    </sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                    <sfgrid:DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Label Text="{Binding FormNum,Mode=OneWay  }" Style="{StaticResource CellLabelSize16}"  />
+                        </DataTemplate>
+                    </sfgrid:DataGridTemplateColumn.CellTemplate>
+                </sfgrid:DataGridTemplateColumn>
+
+                <sfgrid:DataGridTemplateColumn HeaderText="表格/影片說明" ColumnWidthMode="Fill">
+                    <sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                        <DataTemplate>
+                            <Label Text="表格/影片說明" Style="{StaticResource HeaderLabelSize16}" />
+                        </DataTemplate>
+                    </sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                    <sfgrid:DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Label Text="{Binding FormName,Mode=OneWay  }" Style="{StaticResource CellLabelSize16}"  />
+                        </DataTemplate>
+                    </sfgrid:DataGridTemplateColumn.CellTemplate>
+                </sfgrid:DataGridTemplateColumn>
+
+
+                <sfgrid:DataGridTemplateColumn HeaderTextAlignment="Start" ColumnWidthMode="FitByHeader"  
+                               MinimumWidth="20"  MaximumWidth="60"
+                               HeaderText="" >
+                    <sfgrid:DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                                <Image WidthRequest="30" Source="{Binding IsReadImageUrl, Mode=OneWay}" ToolTipProperties.Text="完成時間{binding ReadTime}" />
+                            </StackLayout>
+
+                        </DataTemplate>
+                    </sfgrid:DataGridTemplateColumn.CellTemplate>
+                </sfgrid:DataGridTemplateColumn>
+
+                <sfgrid:DataGridTemplateColumn HeaderText="完成時間" ColumnWidthMode="FitByCell" Width="150">
+                    <sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                        <DataTemplate>
+                            <Label Text="完成時間" Style="{StaticResource HeaderLabelSize16}" HorizontalOptions="Start" />
+                        </DataTemplate>
+                    </sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                    <sfgrid:DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Label 
+                                Text="{Binding ReadTime,Mode=OneWay, StringFormat='{}{0:yyyy/MM/dd tthh:mm:ss}'}" 
+                                Style="{StaticResource CellLabelSize16}"  
+                                WidthRequest="130"  HorizontalOptions="Start" />
+                        </DataTemplate>
+                    </sfgrid:DataGridTemplateColumn.CellTemplate>
+                </sfgrid:DataGridTemplateColumn>
+
+                <sfgrid:DataGridTemplateColumn HeaderTextAlignment="Start" ColumnWidthMode="FitByHeader"  
+               MinimumWidth="20"  MaximumWidth="60"
+               HeaderText="" MappingName="IsSignedUrl">
+                    <sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                        <DataTemplate>
+                            <Label Text="" />
+                        </DataTemplate>
+                    </sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                    <sfgrid:DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                                <Frame BackgroundColor="Transparent" Padding="0" Margin="0">
+                                    <Frame.GestureRecognizers>
+                                        <TapGestureRecognizer Command="{Binding Source={x:Reference dataGrid}, Path=BindingContext.ViewImageCommand}" CommandParameter="{Binding .}"/>
+                                    </Frame.GestureRecognizers>
+                                    <Image WidthRequest="30" Source="{Binding IsSignedUrl, Mode=OneWay}" ToolTipProperties.Text="簽名人" />
+                                    
+                                </Frame>
+                            </StackLayout>
+                        </DataTemplate>
+                    </sfgrid:DataGridTemplateColumn.CellTemplate>
+                </sfgrid:DataGridTemplateColumn>
+
+            </sfgrid:SfDataGrid.Columns>
+
+        </sfgrid:SfDataGrid>
+
+    </VerticalStackLayout>
+</ContentPage>

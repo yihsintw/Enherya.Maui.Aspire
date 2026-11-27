@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Enherya.Maui.Pages.HomePage"
+             BackgroundColor="Red"
+             Title="首頁"
+             xmlns:signPad="clr-namespace:Enherya.Maui.UserControl.Signature"
+             >
+
+
+
+    <Grid  BackgroundColor="white" RowDefinitions="0,*,50" ColumnDefinitions="*">
+        <!--<Path HorizontalOptions="Center" 
+            Stroke="#fff"  Data="m0.30001,0l449,0l0,80.48327c-122.5,64.30167 -332.5,65.89076 -449,7.2429c0,-45.25313 0,-90.47304 0,-135.72617z" Fill="#ABFFBA" />-->
+        <!--<Path Stroke="#fff"  Data="m0.30001,0l449,0l0,257.49244c-122.5,128.86654 -26.5,-98.94878 -449,14.51545c0,-90.69149 0,-181.3164 0,-272.00789z" Fill="Green"/>-->
+
+        
+        <StackLayout IsVisible="False">
+            <Frame BackgroundColor="white"
+                   WidthRequest="100" 
+                   HeightRequest="100" 
+                   CornerRadius="30" Padding="0" Margin="0,10,0,0" HorizontalOptions="Center">
+                <Image WidthRequest="80" HeightRequest="80" BackgroundColor="white" 
+                       Source="https://cdn3.iconfinder.com/data/icons/streamline-icon-set-free-pack/48/Streamline-18-512.png" 
+                       Aspect="AspectFill" 
+                       
+                       Margin="0"/>
+
+            </Frame>
+        </StackLayout>
+        
+        <!--第一欄位-->
+        <Grid Grid.Row="1" 
+      RowDefinitions="*"
+              Margin="5,0,0,0"
+      >
+            <StackLayout Orientation="Vertical">
+                <StackLayout Orientation="Horizontal" Margin="10">
+                    <Image Margin="0" WidthRequest="20" Source="https://cdn2.iconfinder.com/data/icons/web-design-development-ui-vol-4-4/85/Circle_dot_rec_record-512.png" />
+                    <Label Text="客戶" FontSize="18" TextColor="Black" />
+                    
+                </StackLayout>
+
+                <StackLayout  Orientation="Horizontal" HorizontalOptions="StartAndExpand" >
+
+                    <Grid>
+                        <VerticalStackLayout>
+                            <Frame WidthRequest="150" BackgroundColor="Transparent" BorderColor="LightGreen" Padding="0" Margin="20,0,0,0" CornerRadius="30" 
+HorizontalOptions="StartAndExpand">
+                                <Frame.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding NavHealthCommand}" />
+                                </Frame.GestureRecognizers>
+                                <HorizontalStackLayout>
+                                    <Image WidthRequest="25" Source="https://cdn4.iconfinder.com/data/icons/logos-brands-5/24/micro-dot-blog-512.png" />
+                                    <Label TextColor="Black" Text="衛教訓練" FontSize="20" VerticalOptions="Center"  Margin="5,0,0,0" FontAttributes="Bold" />
+                                </HorizontalStackLayout>
+                            </Frame>
+                            
+                            <Frame WidthRequest="280" BackgroundColor="Transparent" BorderColor="LightGreen" Padding="0" Margin="20,10,0,0" CornerRadius="30" 
+        HorizontalOptions="StartAndExpand" IsVisible="False">
+                                <Frame.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding NavPdfGoogleDriveCommand}" />
+                                </Frame.GestureRecognizers>
+                                <HorizontalStackLayout>
+                                    <Image WidthRequest="25" Source="https://cdn4.iconfinder.com/data/icons/logos-brands-5/24/micro-dot-blog-512.png" />
+                                    <Label TextColor="Black" Text="GoogleDrive PDF(WebView)" FontSize="16" VerticalOptions="Center"  Margin="5,0,0,0" FontAttributes="Bold" />
+                                </HorizontalStackLayout>
+                            </Frame>
+                            
+                            
+                            <Frame WidthRequest="280" BackgroundColor="Transparent" BorderColor="LightGreen" Padding="0" Margin="20,10,0,0" CornerRadius="30" 
+        HorizontalOptions="StartAndExpand" IsVisible="False">
+                                <Frame.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding NavPdfSyncFusionEmbededCommand}" />
+                                </Frame.GestureRecognizers>
+                                <HorizontalStackLayout>
+                                    <Image WidthRequest="25" Source="https://cdn4.iconfinder.com/data/icons/logos-brands-5/24/micro-dot-blog-512.png" />
+                                    <Label TextColor="Black" Text="內嵌PDF(SyncFusion)" FontSize="16" VerticalOptions="Center"  Margin="5,0,0,0" FontAttributes="Bold" />
+                                </HorizontalStackLayout>
+                               
+                            </Frame>
+
+                            <Frame WidthRequest="280" BackgroundColor="Transparent" BorderColor="LightGreen" Padding="0" Margin="20,10,0,0" CornerRadius="30" 
+HorizontalOptions="StartAndExpand" IsVisible="False">
+                                <Frame.GestureRecognizers>
+                                    <TapGestureRecognizer Command="{Binding NavPdfSyncFusionUrlCommand}" />
+                                </Frame.GestureRecognizers>
+                                <HorizontalStackLayout>
+                                    <Image WidthRequest="25" Source="https://cdn4.iconfinder.com/data/icons/logos-brands-5/24/micro-dot-blog-512.png" />
+                                    <Label TextColor="Black" Text="PDF Url(SyncFusion)" FontSize="16" VerticalOptions="Center"  Margin="5,0,0,0" FontAttributes="Bold" />
+                                </HorizontalStackLayout>
+                                
+                            </Frame>
+
+                        </VerticalStackLayout>
+                        
+                                                
+                    </Grid>
+
+                    
+
+
+                </StackLayout>
+
+                <Label IsVisible="False" TextColor="Black" Text="簽名" FontSize="16" VerticalOptions="Center"  Margin="5,30,0,0" FontAttributes="Bold" />
+
+                <Grid IsVisible="False">
+                    <Frame  BackgroundColor="Transparent" BorderColor="LightGreen" 
+                            Padding="0" Margin="20,0,0,0" CornerRadius="30" 
+>
+                        <Frame.GestureRecognizers>
+                            <TapGestureRecognizer Command="{Binding NavSignatureCommand}" />
+                        </Frame.GestureRecognizers>
+                        
+
+
+                    </Frame>
+
+
+
+                </Grid>
+
+                <signPad:ucSignaturePad IsVisible="False" WidthRequest="250" HorizontalOptions="StartAndExpand" />
+
+
+
+                <StackLayout IsVisible="False"  Orientation="Horizontal" HorizontalOptions="StartAndExpand" >
+
+                    <Grid>
+                        <Frame WidthRequest="150" BackgroundColor="Transparent" BorderColor="LightGreen" Padding="0" Margin="20,0,0,0" CornerRadius="30" 
+                HorizontalOptions="FillAndExpand">
+                            <Frame.GestureRecognizers>
+                                <TapGestureRecognizer Command="{Binding NavPdfViewerCommand}" />
+                            </Frame.GestureRecognizers>
+                            <StackLayout Orientation="Horizontal" >
+                                <Frame BackgroundColor="SkyBlue" HeightRequest="30" WidthRequest="30" CornerRadius="30" Padding="0" Margin="0">
+                                    <Image>
+                                        <Image.Source>
+                                            <FontImageSource FontFamily="FAS"
+                            Color="Black"
+                            Glyph="{StaticResource icons.health}"/>
+                                        </Image.Source>
+                                    </Image>
+                                </Frame>
+                                <Label Text="PDF Viewer" FontSize="16" VerticalOptions="Center"  Margin="5,0,0,0" FontAttributes="Bold" />
+                            </StackLayout>
+                        </Frame>
+                    </Grid>
+
+
+
+
+                </StackLayout>
+
+
+
+
+            </StackLayout>
+            
+
+        </Grid>
+       
+
+    </Grid>
+</ContentPage>

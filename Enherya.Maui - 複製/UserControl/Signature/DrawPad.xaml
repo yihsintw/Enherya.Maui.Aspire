@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Enherya.Maui.UserControl.Signature.DrawPad"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             Title="DrawPad">
+
+    <Grid ColumnDefinitions="*,*,*"
+              RowDefinitions="*,Auto,0"
+              RowSpacing="10"
+              ColumnSpacing="10"
+              Padding="10">
+
+        <toolkit:DrawingView x:Name="drawingView"
+                Grid.ColumnSpan="3"
+                Lines="{Binding Lines}"
+                LineColor="Black"
+                LineWidth="5"
+                IsMultiLineModeEnabled="True"
+                ShouldClearOnFinish="False"
+                             
+                />
+
+
+
+
+        <Button Grid.Row="1" x:Name="btnCancel" Text="取消" Clicked="btnCancel_Clicked"/>
+        <Button Grid.Row="1" x:Name="btnClear"  Grid.Column="1" Text="清除簽名" Clicked="btnClear_Clicked"/>
+        <Button Grid.Row="1" x:Name="btnConfirm" Grid.Column="2" Text="確定簽名" Clicked="btnConfirm_Clicked" />
+
+        <Image Grid.Row="2" Grid.ColumnSpan="3"
+                   x:Name="drawingImage"
+                   HorizontalOptions="Center"
+                   WidthRequest="400"
+                   HeightRequest="200"
+                   IsVisible="False"
+                   />
+    </Grid>
+</ContentPage>

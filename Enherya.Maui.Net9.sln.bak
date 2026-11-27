@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Enherya.Maui", "Enherya.Maui\Enherya.Maui.csproj", "{FB2512D5-69C2-415C-B7D3-18F9CA7646B6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Enherya.AppHost", "Enherya.AppHost\Enherya.AppHost.csproj", "{186E38AD-EC52-49F4-937E-F068D50E33B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnheryaWebApi", "..\Enherya.Web.Api\EnheryaWebApi\EnheryaWebApi.csproj", "{743DB3DA-7CBC-4C61-A77E-93AD63189C42}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Enherya.ServiceDefaults", "Enherya.ServiceDefaults\Enherya.ServiceDefaults.csproj", "{349E67A6-5210-83B2-A637-D65F170784BA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BeautyCoreDAL", "..\Enherya.Web.Api\BeautyCoreDAL\BeautyCoreDAL.csproj", "{925C487A-A2D5-51A8-E895-CF522BC71459}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "BeautyCoreBase", "..\Enherya.Web.Api\BeautyCoreBase\BeautyCoreBase.vbproj", "{D8BCEDB3-EA75-D9F7-4B57-DCAA177E8EAB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FB2512D5-69C2-415C-B7D3-18F9CA7646B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB2512D5-69C2-415C-B7D3-18F9CA7646B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB2512D5-69C2-415C-B7D3-18F9CA7646B6}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{FB2512D5-69C2-415C-B7D3-18F9CA7646B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB2512D5-69C2-415C-B7D3-18F9CA7646B6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FB2512D5-69C2-415C-B7D3-18F9CA7646B6}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{186E38AD-EC52-49F4-937E-F068D50E33B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{186E38AD-EC52-49F4-937E-F068D50E33B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{186E38AD-EC52-49F4-937E-F068D50E33B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{743DB3DA-7CBC-4C61-A77E-93AD63189C42}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{743DB3DA-7CBC-4C61-A77E-93AD63189C42}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{743DB3DA-7CBC-4C61-A77E-93AD63189C42}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{743DB3DA-7CBC-4C61-A77E-93AD63189C42}.Release|Any CPU.Build.0 = Release|Any CPU
+		{349E67A6-5210-83B2-A637-D65F170784BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{349E67A6-5210-83B2-A637-D65F170784BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{349E67A6-5210-83B2-A637-D65F170784BA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{925C487A-A2D5-51A8-E895-CF522BC71459}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{925C487A-A2D5-51A8-E895-CF522BC71459}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{925C487A-A2D5-51A8-E895-CF522BC71459}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{925C487A-A2D5-51A8-E895-CF522BC71459}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D8BCEDB3-EA75-D9F7-4B57-DCAA177E8EAB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8BCEDB3-EA75-D9F7-4B57-DCAA177E8EAB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8BCEDB3-EA75-D9F7-4B57-DCAA177E8EAB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8BCEDB3-EA75-D9F7-4B57-DCAA177E8EAB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {79480D14-EF00-45B7-B81D-8D34EBE3F946}
+	EndGlobalSection
+EndGlobal

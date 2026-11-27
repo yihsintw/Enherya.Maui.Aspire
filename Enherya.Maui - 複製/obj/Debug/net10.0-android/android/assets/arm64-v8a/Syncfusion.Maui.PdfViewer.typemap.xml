@@ -1,0 +1,12 @@
+<api type="debug" assembly-name="Syncfusion.Maui.PdfViewer" mvid="08901e1da26445b78b667d5fad8aa6eb">
+  <java-to-managed>
+    <entry java-name="crc644a2a1913f48e06d8/LayoutListener" managed-name="Syncfusion.Maui.PdfViewer.LayoutListener, Syncfusion.Maui.PdfViewer" managed-type-token-id="33554615" />
+    <entry java-name="crc644a2a1913f48e06d8/CusotmOnEditorActionListiner" managed-name="Syncfusion.Maui.PdfViewer.CusotmOnEditorActionListiner, Syncfusion.Maui.PdfViewer" managed-type-token-id="33554619" />
+    <entry java-name="crc644a2a1913f48e06d8/CustomPrintDocumentAdapter" managed-name="Syncfusion.Maui.PdfViewer.CustomPrintDocumentAdapter, Syncfusion.Maui.PdfViewer" managed-type-token-id="33554637" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc644a2a1913f48e06d8/LayoutListener" managed-name="Syncfusion.Maui.PdfViewer.LayoutListener, Syncfusion.Maui.PdfViewer" managed-type-token-id="33554615" />
+    <entry java-name="crc644a2a1913f48e06d8/CusotmOnEditorActionListiner" managed-name="Syncfusion.Maui.PdfViewer.CusotmOnEditorActionListiner, Syncfusion.Maui.PdfViewer" managed-type-token-id="33554619" />
+    <entry java-name="crc644a2a1913f48e06d8/CustomPrintDocumentAdapter" managed-name="Syncfusion.Maui.PdfViewer.CustomPrintDocumentAdapter, Syncfusion.Maui.PdfViewer" managed-type-token-id="33554637" />
+  </managed-to-java>
+</api>

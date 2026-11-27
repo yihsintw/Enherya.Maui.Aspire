@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Enherya.Maui.Pages.Pdf.DocViewer"
+             xmlns:syncfusion="clr-namespace:Syncfusion.Maui.PdfViewer;assembly=Syncfusion.Maui.PdfViewer"
+             xmlns:local="clr-namespace:Enherya.Maui.Pages.Pdf"
+             xmlns:viewmodels="clr-namespace:Enherya.Maui.PageModels"
+             xmlns:popup="clr-namespace:Syncfusion.Maui.Popup;assembly=Syncfusion.Maui.Popup"
+             Title="PDF檢視器"
+             NavigatedTo="ContentPage_NavigatedTo"
+             NavigatedFrom="ContentPage_NavigatedFrom"
+             >
+    <ContentPage.BindingContext>
+        <viewmodels:PdfViewerViewModel />
+    </ContentPage.BindingContext>
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <Style TargetType="Button" x:Key="DeclineButtonStyle">
+                <Setter Property="CornerRadius" Value="20"/>
+                <Setter Property="BorderColor" Value="#79747E"/>
+                <Setter Property="BorderWidth" Value="1"/>
+                <Setter Property="BackgroundColor" Value="Transparent" />
+                <Setter Property="FontSize" Value="14"/>
+                <Setter Property="FontFamily" Value="Roboto-Medium"/>
+                <Setter Property="CharacterSpacing" Value="0.1"/>
+            </Style>
+
+            <Style TargetType="Button" x:Key="AcceptButtonStyle">
+                <Setter Property="CornerRadius" Value="20"/>
+                <Setter Property="BorderWidth" Value="1"/>
+                <Setter Property="FontSize" Value="14"/>
+                <Setter Property="FontFamily" Value="Roboto-Medium"/>
+                <Setter Property="CharacterSpacing" Value="0.1"/>
+            </Style>
+
+            <Style TargetType="Label" x:Key="PopupContentLabelStyle">
+                <Setter Property="FontFamily" Value="Roboto-Regular"/>
+                <Setter Property="FontSize" Value="14"/>
+            </Style>
+
+            <Style TargetType="Label" x:Key="PopupHeaderLabelStyle">
+                <Setter Property="FontFamily" Value="Roboto-Regular"/>
+                <Setter Property="FontSize" Value="24"/>
+                <Setter Property="CharacterSpacing" Value="0.15"/>
+            </Style>
+
+            <Style TargetType="popup:SfPopup" x:Key="PopupStyle">
+                <Setter Property="PopupStyle">
+                    <Setter.Value>
+                        <popup:PopupStyle HasShadow="True" CornerRadius="16"/>
+                    </Setter.Value>
+                </Setter>
+            </Style>
+
+            <Style x:Key="buttonIconStyle" TargetType="Button">
+                <Setter Property="BorderWidth" Value="0" />
+                <Setter Property="FontSize" Value="18" />
+                <Setter Property="Padding" Value="4" />
+                <Setter Property="VerticalOptions" Value="Center" />
+                <Setter Property="BackgroundColor" Value="Transparent"/>
+                <Setter Property="FontFamily" Value="Maui Material Assets" />
+                <Setter Property="VisualStateManager.VisualStateGroups">
+                    <VisualStateGroupList>
+                        <VisualStateGroup x:Name="CommonStates">
+                            <VisualState x:Name="Normal"/>
+                            <VisualState x:Name="PointerOver">
+                                <VisualState.Setters>
+                                    <Setter Property="BackgroundColor" Value="#1449454f" />
+                                </VisualState.Setters>
+                            </VisualState>
+                            <VisualState x:Name="Pressed">
+                                <VisualState.Setters>
+                                    <Setter Property="BackgroundColor" Value="#261c1b1e" />
+                                </VisualState.Setters>
+                            </VisualState>
+                        </VisualStateGroup>
+                    </VisualStateGroupList>
+                </Setter>
+                <Style.Triggers>
+                    <Trigger Property = "IsEnabled" Value = "True" TargetType="Button">
+                        <Setter Property="BackgroundColor" Value="Transparent"/>
+                        <Setter Property="Opacity" Value="1" />
+                    </Trigger>
+                    <Trigger Property = "IsEnabled" Value = "False" TargetType="Button">
+                        <Setter Property="BackgroundColor" Value="Transparent"/>
+                        <Setter Property="Opacity" Value="0.25" />
+                    </Trigger>
+                </Style.Triggers>
+            </Style>
+
+        </ResourceDictionary>
+
+
+    </ContentPage.Resources>
+    <Grid>
+
+        <Grid RowDefinitions="50,*">
+            <Grid Grid.Row="0" BackgroundColor="#F3EDF7">
+                <HorizontalStackLayout Spacing="16" Margin="20,0,0,0" HorizontalOptions="Start">
+                    <!--<Button x:Name="openButton" IsVisible="False" ToolTipProperties.Text="Open PDF" Style="{x:StaticResource buttonIconStyle}" TextColor="Black" Text="&#xe712;" Command="{Binding OpenCommand}" />-->
+                    <Button x:Name="saveAsButton" ToolTipProperties.Text="儲存變更" Style="{x:StaticResource buttonIconStyle}" TextColor="Black" FontFamily="FAS" Text="&#xf0c7;" Clicked="saveAsButton_Clicked" />
+
+                    <Rectangle Fill="#CAC4D0" Margin="-4,0,-4,0" HeightRequest="24" WidthRequest="2" />
+
+                    <Button x:Name="printButton" ToolTipProperties.Text="列印表格" Style="{x:StaticResource buttonIconStyle}" TextColor="Black" FontFamily="FAS" Text="&#xf02f;" Command="{Binding PrintDocumentCommand}"/>
+
+                    <Rectangle Fill="#CAC4D0" Margin="-4,0,-4,0" HeightRequest="24" WidthRequest="2" />
+                    <!--
+                    <Button x:Name="exportButton" IsVisible="False" ToolTipProperties.Text="Export form data to an XFDF file" Style="{x:StaticResource buttonIconStyle}" TextColor="Black" Text="&#xe781;" Clicked="exportButton_Clicked" />
+                    <Button x:Name="importButton" IsVisible="False" ToolTipProperties.Text="Import form data from an XFDF file" Style="{x:StaticResource buttonIconStyle}" TextColor="Black" Text="&#xe782;" Clicked="importButton_Clicked" />
+                    -->
+
+                    <Rectangle Fill="#CAC4D0" Margin="-4,0,-4,0" HeightRequest="24" WidthRequest="2" />
+                    <Button x:Name="undoButton" ToolTipProperties.Text="回到上一動作" Style="{x:StaticResource buttonIconStyle}" TextColor="Black" FontFamily="FAS" Text="&#xf2ea;" Command="{Binding Path=UndoCommand,Source={x:Reference PdfViewer}}" />
+                    <Button x:Name="redoButton" ToolTipProperties.Text="重覆上一動作" Style="{x:StaticResource buttonIconStyle}" TextColor="Black" FontFamily="FAS" Text="&#xf2f9;" Command="{Binding Path=RedoCommand,Source={x:Reference PdfViewer}}" />
+
+                    <Rectangle Fill="#CAC4D0" Margin="-4,0,-4,0" HeightRequest="24" WidthRequest="2" />
+                    <!--顯示簽名工具-->
+                    <Button x:Name="toolSignatureButton" ToolTipProperties.Text="顯示/隱藏簽名工具" Style="{x:StaticResource buttonIconStyle}" FontFamily="FAS" TextColor="Blue" Text="&#xf5b7;" Clicked="toolSignatureButton_Clicked" />
+
+                    <Rectangle Fill="#CAC4D0" Margin="-4,0,-4,0" HeightRequest="24" WidthRequest="2" />
+                    <!--重新載入表格-->
+                    <Button x:Name="reloadButton" ToolTipProperties.Text="重新填寫" Style="{x:StaticResource buttonIconStyle}" FontFamily="FAS" TextColor="Red" Text="&#xf2f9;" Command="{Binding ReloadDocumentCommand}" />
+
+                    <!--刪除選取的項目-->
+                    <Button x:Name="deleteButton" IsVisible="False" ToolTipProperties.Text="刪除簽名" Style="{x:StaticResource buttonIconStyle}" FontFamily="FAS" TextColor="Red" Text="&#xf1f8;" Clicked="deleteButton_Clicked" />
+
+                </HorizontalStackLayout>
+                <!--
+                <Button HorizontalOptions="End" x:Name="deleteButton" IsVisible="False" Margin="0,0,10,0" ToolTipProperties.Text="Delete signature" Style="{x:StaticResource buttonIconStyle}" TextColor="Black" Text="&#xe70f;" Clicked="deleteButton_Clicked" />
+                -->
+            </Grid>
+            <Grid Grid.Row="1">
+                <syncfusion:SfPdfViewer x:Name="PdfViewer"
+                                        ShowToolbars="False"
+                                        ZoomMode="FitToWidth"
+                                        AnnotationSelected="pdfViewer_AnnotationSelected"
+                                        AnnotationDeselected="pdfViewer_AnnotationDeselected"
+                                        DocumentSource="{Binding PdfDocumentStream}" 
+                                        DocumentLoaded="PdfViewer_DocumentLoaded"  
+                                        SignatureCreated="PdfViewer_SignatureCreated"
+                                        SignatureModalViewDisappearing="PdfViewer_SignatureModalViewDisappearing"
+                                        SignatureModalViewAppearing="PdfViewer_SignatureModalViewAppearing"
+                                         />
+
+                <Button x:Name="signatureButton" 
+                        Background="#6750A4" FontSize="24" ToolTipProperties.Text="新增簽名" FontFamily="FAS" Text="&#xf5ad;" TextColor="White" VerticalOptions="End" HorizontalOptions="End" 
+                        Margin="0,0,50,50" 
+                        CornerRadius="30" WidthRequest="60" HeightRequest="60" 
+                        Clicked="signatureButton_Clicked"
+                        IsVisible="False">
+                    <Button.Shadow>
+                        <Shadow Brush="Black" Offset="0,0" Radius="5" Opacity="0.5" />
+                    </Button.Shadow>
+                </Button>
+            </Grid>
+        </Grid>
+
+    </Grid>
+
+
+
+
+</ContentPage>

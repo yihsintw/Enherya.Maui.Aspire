@@ -1,0 +1,11 @@
+/Users/liny/Documents/Projects/Repos/Enherya.Maui.Aspire/Enherya.Maui.csproj.ClientStub.disabled/obj/Release/net9.0-ios/ios-arm64/actool/_PartialAppManifest.items
+/Users/liny/Documents/Projects/Repos/Enherya.Maui.Aspire/Enherya.Maui.csproj.ClientStub.disabled/obj/Release/net9.0-ios/ios-arm64/actool/_BundleResourceWithLogicalName.items
+/Users/liny/Documents/Projects/Repos/Enherya.Maui.Aspire/Enherya.Maui.csproj.ClientStub.disabled/obj/Release/net9.0-ios/ios-arm64/actool/_ProcessedImageAssetsPath.items
+/Users/liny/Documents/Projects/Repos/Enherya.Maui.Aspire/Enherya.Maui.csproj.ClientStub.disabled/obj/Release/net9.0-ios/ios-arm64/ibtool/_ProcessedInterfaceDefinitionsPath.items
+/Users/liny/Documents/Projects/Repos/Enherya.Maui.Aspire/Enherya.Maui.csproj.ClientStub.disabled/obj/Release/net9.0-ios/ios-arm64/copySceneKitAssets/_ProcessedSceneKitAssetsPath.items
+/Users/liny/Documents/Projects/Repos/Enherya.Maui.Aspire/Enherya.Maui.csproj.ClientStub.disabled/obj/Release/net9.0-ios/ios-arm64/collada/_ProcessedColladaAssetsPath.items
+/Users/liny/Documents/Projects/Repos/Enherya.Maui.Aspire/Enherya.Maui.csproj.ClientStub.disabled/obj/Release/net9.0-ios/ios-arm64/atlas/_ProcessedTextureAtlasesPath.items
+/Users/liny/Documents/Projects/Repos/Enherya.Maui.Aspire/Enherya.Maui.csproj.ClientStub.disabled/obj/Release/net9.0-ios/ios-arm64/coremlc/_PartialAppManifest.items
+/Users/liny/Documents/Projects/Repos/Enherya.Maui.Aspire/Enherya.Maui.csproj.ClientStub.disabled/obj/Release/net9.0-ios/ios-arm64/coremlc/_BundleResourceWithLogicalName.items
+/Users/liny/Documents/Projects/Repos/Enherya.Maui.Aspire/Enherya.Maui.csproj.ClientStub.disabled/obj/Release/net9.0-ios/ios-arm64/_ProcessedBundleResourcesPath.items
+/Users/liny/Documents/Projects/Repos/Enherya.Maui.Aspire/Enherya.Maui.csproj.ClientStub.disabled/obj/Release/net9.0-ios/ios-arm64/_ProcessedContentPath.items

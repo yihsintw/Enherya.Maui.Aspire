@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Enherya.Maui.Pages.MedEduPage"
+             xmlns:viewmodels="clr-namespace:Enherya.Maui.PageModels"
+             xmlns:sfgrid="clr-namespace:Syncfusion.Maui.DataGrid;assembly=Syncfusion.Maui.DataGrid"
+             NavigatedTo="ContentPage_NavigatedTo"
+             Shell.TabBarIsVisible ="False"
+             Shell.NavBarIsVisible="True"
+             
+             Title="衛教訓練">
+
+    <ContentPage.BindingContext>
+        <viewmodels:MedEduViewModel />
+    </ContentPage.BindingContext>
+    <ContentPage.Resources>
+        <OnPlatform x:Key="margin" x:TypeArguments="Thickness">
+            <On Platform="WinUI,MacCatalyst" Value="3"/>
+        </OnPlatform>
+
+        <Color x:Key="lightThemeColor">#66C4D4FD</Color>
+        <Color x:Key="darkThemeColor">#661849A9</Color>
+        <Color x:Key="headerLightThemeColor">#C4D4FD</Color>
+        <Color x:Key="headerDarkThemeColor">#1849A9</Color>
+
+        <Style TargetType="Label" x:Key="lblSize">
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="VerticalOptions" Value="Center"/>
+        </Style>
+        <Style TargetType="Label" x:Key="CellLabelSize16">
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="VerticalOptions" Value="Center"/>
+        </Style>
+        <Style TargetType="sfgrid:DataGridHeaderRow">
+            <Setter Property="Background"
+        Value="{AppThemeBinding Light={StaticResource headerLightThemeColor}, Dark={StaticResource headerDarkThemeColor}}" />
+        </Style>
+        <Style TargetType="sfgrid:DataGridHeaderCell">
+            <Setter Property="FontFamily"
+        Value="Roboto-Medium" />
+            <Setter Property="FontSize"
+        Value="16" />
+        </Style>
+        <Style TargetType="sfgrid:DataGridCell">
+            <Setter Property="FontSize"
+        Value="16" />
+        </Style>
+
+    </ContentPage.Resources>
+   
+        <Grid HorizontalOptions="Fill" VerticalOptions="Fill">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+        
+            <!--第一列-->
+            <Label Grid.Row="0"
+             Text="衛教訓練" FontSize="Subtitle"
+             VerticalOptions="Center" 
+             HorizontalOptions="Center" />
+        
+            <!--第二列-->
+            <HorizontalStackLayout Grid.Row="1"
+                HorizontalOptions="Center" VerticalOptions="Center" 
+                    Margin="0,20,0,0">
+                <Label Text="執行時間:  從" FontSize="18" Margin="0,7,0,0" />
+                <DatePicker FontSize="18" x:Name="dtpExecDateFrom" Date="{Binding DateFrom}"/>
+                <Label FontSize="18" Text="至" Margin="0,7,0,0"/>
+                <DatePicker x:Name="dtpExecDateEnd" FontSize="18"   Date="{Binding DateEnd}" />
+                <Button Text="查詢" Command="{Binding SearchMedEduCommand}" FontSize="Small" />
+            </HorizontalStackLayout>
+
+            <!--第三列-->
+            <sfgrid:SfDataGrid x:Name="dataGrid" Grid.Row="2"
+         ItemsSource="{Binding MedEduList}"
+         Margin="{StaticResource margin}"
+         AutoGenerateColumnsMode="None"
+         RowHeight="60"
+         HorizontalScrollBarVisibility="Always"
+         VerticalScrollBarVisibility="Always"
+         HeaderRowHeight="52"
+         SelectionMode="Single" 
+         NavigationMode="Row" 
+         SelectedRows="{Binding DataGridSelectedItems}"
+         CellTappedCommand="{Binding CellTappedCommand}"
+         ColumnWidthMode="Fill"
+         VerticalOptions="Fill"
+         >
+                <sfgrid:SfDataGrid.DefaultStyle>
+                    <sfgrid:DataGridStyle AlternateRowBackground="{AppThemeBinding Light={StaticResource lightThemeColor}, Dark={StaticResource darkThemeColor}}"></sfgrid:DataGridStyle>
+                </sfgrid:SfDataGrid.DefaultStyle>
+
+
+                <sfgrid:SfDataGrid.Columns>
+
+
+
+                    <sfgrid:DataGridTemplateColumn HeaderText="執行日期" ColumnWidthMode="FitByCell" Width="120">
+                        <sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                            <DataTemplate>
+                                <Label Text="執行日期" Style="{StaticResource CellLabelSize16}" />
+                            </DataTemplate>
+                        </sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                        <sfgrid:DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Label Text="{Binding ExecDate,Mode=OneWay  }" Style="{StaticResource CellLabelSize16}"  />
+                            </DataTemplate>
+                        </sfgrid:DataGridTemplateColumn.CellTemplate>
+                    </sfgrid:DataGridTemplateColumn>
+
+                    <sfgrid:DataGridTemplateColumn  HeaderTextAlignment="Start" CellTextAlignment="Start" ColumnWidthMode="FitByHeader">
+                        <sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                            <DataTemplate>
+                                <Label Text="客戶姓名" Style="{StaticResource CellLabelSize16}" />
+                            </DataTemplate>
+                        </sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                        <sfgrid:DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Label Text="{Binding CustName,Mode=OneWay}" Style="{StaticResource CellLabelSize16}" />
+                            </DataTemplate>
+                        </sfgrid:DataGridTemplateColumn.CellTemplate>
+                    </sfgrid:DataGridTemplateColumn>
+
+                    <sfgrid:DataGridTemplateColumn HeaderText="療程編號" HeaderTextAlignment="Start" CellTextAlignment="Start" ColumnWidthMode="FitByHeader" Width="120">
+                        <sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                            <DataTemplate>
+                                <Label Text="療程編號" Style="{StaticResource CellLabelSize16}" />
+                            </DataTemplate>
+                        </sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                        <sfgrid:DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Label Text="{Binding HealDetailNo,Mode=OneWay}" Style="{StaticResource CellLabelSize16}" />
+                            </DataTemplate>
+                        </sfgrid:DataGridTemplateColumn.CellTemplate>
+                    </sfgrid:DataGridTemplateColumn>
+
+                    <sfgrid:DataGridTemplateColumn HeaderText="療程名稱" HeaderTextAlignment="Start" CellTextAlignment="Start" ColumnWidthMode="Fill">
+                        <sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                            <DataTemplate>
+                                <Label Text="療程名稱" Style="{StaticResource CellLabelSize16}" />
+                            </DataTemplate>
+                        </sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                        <sfgrid:DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Label Text="{Binding ItemName,Mode=OneWay}"  Style="{StaticResource CellLabelSize16}" />
+                            </DataTemplate>
+                        </sfgrid:DataGridTemplateColumn.CellTemplate>
+                    </sfgrid:DataGridTemplateColumn>
+
+                    <sfgrid:DataGridTemplateColumn HeaderText="醫師" Width="80" HeaderTextAlignment="Start" CellTextAlignment="Start" ColumnWidthMode="FitByCell">
+                        <sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                            <DataTemplate>
+                                <Label Text="醫師" Style="{StaticResource CellLabelSize16}" />
+                            </DataTemplate>
+                        </sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                        <sfgrid:DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Label Text="{Binding DocName,Mode=OneWay}" Style="{StaticResource CellLabelSize16}"/>
+                            </DataTemplate>
+                        </sfgrid:DataGridTemplateColumn.CellTemplate>
+                    </sfgrid:DataGridTemplateColumn>
+
+                    <sfgrid:DataGridTemplateColumn HeaderText="醫師2" Width="80" HeaderTextAlignment="Start" CellTextAlignment="Start" ColumnWidthMode="FitByCell">
+                        <sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                            <DataTemplate>
+                                <Label Text="醫師2" Style="{StaticResource CellLabelSize16}" />
+                            </DataTemplate>
+                        </sfgrid:DataGridTemplateColumn.HeaderTemplate>
+                        <sfgrid:DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Label Text="{Binding DocName2,Mode=OneWay}"  Style="{StaticResource CellLabelSize16}"/>
+                            </DataTemplate>
+                        </sfgrid:DataGridTemplateColumn.CellTemplate>
+                    </sfgrid:DataGridTemplateColumn>
+
+
+
+
+                    <sfgrid:DataGridTemplateColumn HeaderTextAlignment="Start" ColumnWidthMode="FitByHeader"  
+     MinimumWidth="20"  
+     HeaderText="完成" Width="80">
+                        <sfgrid:DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <StackLayout HorizontalOptions="Center" VerticalOptions="Center">
+                                    <Image WidthRequest="25" Source="{Binding IsCompletedImageUrl, Mode=OneWay}" />
+                                </StackLayout>
+
+                            </DataTemplate>
+                        </sfgrid:DataGridTemplateColumn.CellTemplate>
+                    </sfgrid:DataGridTemplateColumn>
+                </sfgrid:SfDataGrid.Columns>
+
+            </sfgrid:SfDataGrid>
+
+        </Grid>
+
+    <!--<VerticalStackLayout>
+
+        --><!--<CollectionView ItemsSource="{Binding MedEduList}" IsVisible="True">
+        <CollectionView.ItemTemplate>
+            <DataTemplate>
+                <VerticalStackLayout>
+                    <SwipeView>
+                        <SwipeView.LeftItems>
+                            <SwipeItem Text="AAAAA" />
+                        </SwipeView.LeftItems>
+                        <HorizontalStackLayout>
+                            <Label Text="{Binding CustName}" TextColor="Black" />
+                            <Label Text="CCCC" TextColor="Black" />
+                        </HorizontalStackLayout>
+
+                    </SwipeView>
+                </VerticalStackLayout>
+                
+            </DataTemplate>
+        </CollectionView.ItemTemplate>
+    </CollectionView>-->
+
+        <!--<sfgrid:SfDataGrid x:Name="dataGrid"
+                       ItemsSource="{Binding MedEduList}">
+        
+    </sfgrid:SfDataGrid>-->
+
+
+
+
+
+        <!--<CollectionView  Margin="20,0,0,0" ItemsSource="{Binding MedEduList}">
+        -->
+        <!--<CollectionView.ItemsSource>
+            <x:Array Type="{x:Type x:String}">
+                <x:String>Item 1</x:String>
+                <x:String>Item 2</x:String>
+            </x:Array>
+        </CollectionView.ItemsSource>-->
+        <!--
+
+        <CollectionView.ItemTemplate>
+            <DataTemplate>
+                <VerticalStackLayout>
+                    <Label FontSize="Small" Text="執行日期:" />
+                    <Label FontSize="Small" Text="{Binding ExecDate}" />
+                    <Label FontSize="Small" Text="客戶:" />
+                    <Label FontSize="Small" Text="{Binding CustName}" />
+                    <Label FontSize="Small" Text="療程編號:" />
+                    <Label FontSize="Small" Text="{Binding HealDetailNo}" />
+                    <Label FontSize="Small" Text="療程名稱:" />
+                    <Label FontSize="Small" Text="{Binding ItemName}" />
+                    <Label FontSize="Small" Text="醫師1:" />
+                    <Label FontSize="Small" Text="{Binding DocName}" />
+                    <Label FontSize="Small" Text="醫師2:" />
+                    <Label FontSize="Small" Text="{Binding DocName2}" />
+                </VerticalStackLayout>
+
+            </DataTemplate>
+        </CollectionView.ItemTemplate>
+    </CollectionView>--><!--
+    </VerticalStackLayout>-->
+
+</ContentPage>

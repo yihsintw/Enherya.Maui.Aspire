@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Sentry.Bindings.Cocoa.resources2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Enherya.Maui/bin/Release/net9.0-ios/iossimulator-arm64/Sentry.Bindings.Cocoa.resources.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

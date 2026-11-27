@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Enherya.Maui.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Enherya.Maui"
+    xmlns:pages="clr-namespace:Enherya.Maui.Pages"
+    xmlns:models="clr-namespace:Enherya.Maui.Models"
+    Title="元和雅行動版"
+    Shell.TabBarIsVisible="False"
+    Shell.NavBarIsVisible ="True"
+    Shell.FlyoutItemIsVisible="False"
+    Shell.BackgroundColor="#222"
+    Shell.TitleColor="LightGray"
+    Shell.ForegroundColor="LightYellow"
+    >
+    
+    <!-- <Shell.ToolbarItems>
+        <ToolbarItem Routing.Route="HomePage" Text="首頁" Command="{Binding NavHomeCommand}" >
+            <ToolbarItem.IconImageSource>
+                <FontImageSource Glyph="{StaticResource icons.home}"
+                                 Color="White"
+                     FontFamily="FAS" />
+            </ToolbarItem.IconImageSource>
+        </ToolbarItem>
+        
+    </Shell.ToolbarItems> -->
+
+    <!-- <ShellContent
+        Title="登入頁"
+        ContentTemplate="{DataTemplate local:LoginPage}" Shell.TitleColor="White" 
+        Shell.BackgroundColor="#232554"
+        FlyoutItemIsVisible="False"
+        Shell.FlyoutBehavior="Disabled"
+        Route="LoginPage" 
+        /> -->
+
+    
+
+    <ShellContent Title="登入頁" ContentTemplate="{DataTemplate local:LoginPage}">
+        <ShellContent.Icon>
+            <FontImageSource FontFamily="FAS"
+         Color="Black"
+         Glyph="{StaticResource icons.home}"/>
+        </ShellContent.Icon>
+    </ShellContent>
+    
+    <FlyoutItem Route="MedEduPage" FlyoutDisplayOptions="AsMultipleItems">
+        <FlyoutItem.Icon>
+            <FontImageSource FontFamily="FAS"
+                         Color="Black"
+                         Glyph="{StaticResource icons.home}"/>
+        </FlyoutItem.Icon>
+        <ShellContent x:Name="homeShellContent" Title="首頁" ContentTemplate="{DataTemplate pages:MedEduPage}"
+                      FlyoutItemIsVisible="True"
+                      
+                      >
+            <ShellContent.Icon>
+                <FontImageSource FontFamily="FAS"
+                Color="Black"
+                Glyph="{StaticResource icons.home}"/>
+            </ShellContent.Icon>
+        </ShellContent>
+<!--         
+        <Tab Title="客戶" Route="CustomerPage">
+            <Tab.Icon>
+                <FontImageSource FontFamily="FAS"
+          Color="Black"
+          Glyph="{StaticResource icons.customer}"/>
+            </Tab.Icon>
+            <ShellContent Title="客戶查詢" ContentTemplate="{DataTemplate customer:CustomerSearchPage}" />
+            <ShellContent Title="客戶基本建立/維護" ContentTemplate="{DataTemplate customer:CustomerSearchPage}" />
+        </Tab>
+        <Tab Title="訂單">
+            <Tab.Icon>
+                <FontImageSource FontFamily="FAS"
+          Color="Black"
+          Glyph="{StaticResource icons.order}"/>
+            </Tab.Icon>
+            <ShellContent Title="訂單查詢" ContentTemplate="{DataTemplate order:OrderSearchPage}" />
+            <ShellContent Title="訂單建立/維護" ContentTemplate="{DataTemplate order:OrderSearchPage}" />
+        </Tab> -->
+    
+    </FlyoutItem>
+
+   
+
+
+    <MenuFlyoutSeparator />
+    
+    <Shell.FlyoutFooter>
+        <StackLayout Padding="20">
+            <Button Text="登出" 
+                    Command="{Binding SignOutCommand}" 
+                    CommandParameter="{Binding .}"
+                    BackgroundColor="#1D8343" 
+                    Clicked="Button_Clicked"/>
+        </StackLayout>
+    </Shell.FlyoutFooter>
+
+</Shell>

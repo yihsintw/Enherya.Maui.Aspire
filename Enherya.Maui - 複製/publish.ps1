@@ -1,0 +1,1 @@
+dotnet publish "/Users/liny/Documents/Projects/Repos/Enherya.Maui.Aspire/Enherya.Maui/Enherya.Maui.csproj" -f net10.0-ios -c Release -p:ArchiveOnBuild=true -p:RuntimeIdentifier=ios-arm64 -p:CodesignKey="Apple Distribution: Yihsin Lin (SQA8YJ6C5X)" -p:CodesignProvision="EnhDistProfile20250605"

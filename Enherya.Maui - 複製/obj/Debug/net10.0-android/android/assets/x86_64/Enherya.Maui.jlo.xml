@@ -1,0 +1,26 @@
+<api>
+  <jcw-types>
+    <type name="IntermediateActivity" package="crc64244481023df39867" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="android.app.Activity" partial_assembly_qualified_name="IntermediateActivity, Enherya.Maui">
+      <constructors>
+        <constructor name="IntermediateActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+      </constructors>
+      <methods>
+        <method name="onCreate" method="n_onCreate:(Landroid/os/Bundle;)V:GetOnCreate_Landroid_os_Bundle_Handler" jni_signature="(Landroid/os/Bundle;)V" params="android.os.Bundle p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+        <method name="onSaveInstanceState" method="n_onSaveInstanceState:(Landroid/os/Bundle;)V:GetOnSaveInstanceState_Landroid_os_Bundle_Handler" jni_signature="(Landroid/os/Bundle;)V" params="android.os.Bundle p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+        <method name="onActivityResult" method="n_onActivityResult:(IILandroid/content/Intent;)V:GetOnActivityResult_IILandroid_content_Intent_Handler" jni_signature="(IILandroid/content/Intent;)V" params="int p0, int p1, android.content.Intent p2" retval="void" is_dynamically_registered="True" super_call="p0, p1, p2" activate_call="p0, p1, p2" />
+      </methods>
+    </type>
+    <type name="MainActivity" package="crc64219d2ca2a4737524" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="Enherya.Maui.MainActivity, Enherya.Maui">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc64219d2ca2a4737524" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="Enherya.Maui.MainApplication, Enherya.Maui" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="Enherya.Maui" module-name="Enherya.Maui.dll">
+    <type assembly-qualified-name="IntermediateActivity, Enherya.Maui, Version=4.1.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="IntermediateActivity" java-key="crc64244481023df39867.IntermediateActivity" managed-key="IntermediateActivity" partial-assembly-qualified-name="IntermediateActivity, Enherya.Maui" />
+    <type assembly-qualified-name="Enherya.Maui.MainActivity, Enherya.Maui, Version=4.1.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="enherya.maui.MainActivity" java-key="crc64219d2ca2a4737524.MainActivity" managed-key="Enherya.Maui.MainActivity" partial-assembly-qualified-name="Enherya.Maui.MainActivity, Enherya.Maui" />
+    <type assembly-qualified-name="Enherya.Maui.MainApplication, Enherya.Maui, Version=4.1.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="enherya.maui.MainApplication" java-key="crc64219d2ca2a4737524.MainApplication" managed-key="Enherya.Maui.MainApplication" partial-assembly-qualified-name="Enherya.Maui.MainApplication, Enherya.Maui" />
+  </acw-types>
+</api>

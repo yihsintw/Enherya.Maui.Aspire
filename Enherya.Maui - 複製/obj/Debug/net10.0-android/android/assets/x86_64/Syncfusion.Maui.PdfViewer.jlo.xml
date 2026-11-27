@@ -1,0 +1,41 @@
+<api>
+  <jcw-types>
+    <type name="LayoutListener" package="crc644a2a1913f48e06d8" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="java.lang.Object" partial_assembly_qualified_name="Syncfusion.Maui.PdfViewer.LayoutListener, Syncfusion.Maui.PdfViewer">
+      <implemented_interfaces>
+        <interface name="android.view.ViewTreeObserver.OnGlobalLayoutListener" />
+      </implemented_interfaces>
+      <constructors>
+        <constructor name="LayoutListener" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+      </constructors>
+      <methods>
+        <method name="onGlobalLayout" method="n_onGlobalLayout:()V:GetOnGlobalLayoutHandler:Android.Views.ViewTreeObserver+IOnGlobalLayoutListenerInvoker, Mono.Android, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" jni_signature="()V" retval="void" is_dynamically_registered="True" />
+      </methods>
+    </type>
+    <type name="CusotmOnEditorActionListiner" package="crc644a2a1913f48e06d8" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="java.lang.Object" partial_assembly_qualified_name="Syncfusion.Maui.PdfViewer.CusotmOnEditorActionListiner, Syncfusion.Maui.PdfViewer">
+      <implemented_interfaces>
+        <interface name="android.widget.TextView.OnEditorActionListener" />
+      </implemented_interfaces>
+      <constructors>
+        <constructor name="CusotmOnEditorActionListiner" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+      </constructors>
+      <methods>
+        <method name="onEditorAction" method="n_onEditorAction:(Landroid/widget/TextView;ILandroid/view/KeyEvent;)Z:GetOnEditorAction_Landroid_widget_TextView_ILandroid_view_KeyEvent_Handler:Android.Widget.TextView+IOnEditorActionListenerInvoker, Mono.Android, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" jni_signature="(Landroid/widget/TextView;ILandroid/view/KeyEvent;)Z" params="android.widget.TextView p0, int p1, android.view.KeyEvent p2" retval="boolean" is_dynamically_registered="True" super_call="p0, p1, p2" activate_call="p0, p1, p2" />
+      </methods>
+    </type>
+    <type name="CustomPrintDocumentAdapter" package="crc644a2a1913f48e06d8" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="android.print.PrintDocumentAdapter" partial_assembly_qualified_name="Syncfusion.Maui.PdfViewer.CustomPrintDocumentAdapter, Syncfusion.Maui.PdfViewer">
+      <constructors>
+        <constructor name="CustomPrintDocumentAdapter" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+      </constructors>
+      <methods>
+        <method name="onLayout" method="n_onLayout:(Landroid/print/PrintAttributes;Landroid/print/PrintAttributes;Landroid/os/CancellationSignal;Landroid/print/PrintDocumentAdapter$LayoutResultCallback;Landroid/os/Bundle;)V:GetOnLayout_Landroid_print_PrintAttributes_Landroid_print_PrintAttributes_Landroid_os_CancellationSignal_Landroid_print_PrintDocumentAdapter_LayoutResultCallback_Landroid_os_Bundle_Handler" jni_signature="(Landroid/print/PrintAttributes;Landroid/print/PrintAttributes;Landroid/os/CancellationSignal;Landroid/print/PrintDocumentAdapter$LayoutResultCallback;Landroid/os/Bundle;)V" params="android.print.PrintAttributes p0, android.print.PrintAttributes p1, android.os.CancellationSignal p2, android.print.PrintDocumentAdapter.LayoutResultCallback p3, android.os.Bundle p4" retval="void" is_dynamically_registered="True" super_call="p0, p1, p2, p3, p4" activate_call="p0, p1, p2, p3, p4" />
+        <method name="onWrite" method="n_onWrite:([Landroid/print/PageRange;Landroid/os/ParcelFileDescriptor;Landroid/os/CancellationSignal;Landroid/print/PrintDocumentAdapter$WriteResultCallback;)V:GetOnWrite_arrayLandroid_print_PageRange_Landroid_os_ParcelFileDescriptor_Landroid_os_CancellationSignal_Landroid_print_PrintDocumentAdapter_WriteResultCallback_Handler" jni_signature="([Landroid/print/PageRange;Landroid/os/ParcelFileDescriptor;Landroid/os/CancellationSignal;Landroid/print/PrintDocumentAdapter$WriteResultCallback;)V" params="android.print.PageRange[] p0, android.os.ParcelFileDescriptor p1, android.os.CancellationSignal p2, android.print.PrintDocumentAdapter.WriteResultCallback p3" retval="void" is_dynamically_registered="True" super_call="p0, p1, p2, p3" activate_call="p0, p1, p2, p3" />
+        <method name="onFinish" method="n_onFinish:()V:GetOnFinishHandler" jni_signature="()V" retval="void" is_dynamically_registered="True" />
+      </methods>
+    </type>
+  </jcw-types>
+  <acw-types partial-assembly-name="Syncfusion.Maui.PdfViewer" module-name="Syncfusion.Maui.PdfViewer.dll">
+    <type assembly-qualified-name="Syncfusion.Maui.PdfViewer.LayoutListener, Syncfusion.Maui.PdfViewer, Version=29.2.8.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="syncfusion.maui.pdfviewer.LayoutListener" java-key="crc644a2a1913f48e06d8.LayoutListener" managed-key="Syncfusion.Maui.PdfViewer.LayoutListener" partial-assembly-qualified-name="Syncfusion.Maui.PdfViewer.LayoutListener, Syncfusion.Maui.PdfViewer" />
+    <type assembly-qualified-name="Syncfusion.Maui.PdfViewer.CusotmOnEditorActionListiner, Syncfusion.Maui.PdfViewer, Version=29.2.8.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="syncfusion.maui.pdfviewer.CusotmOnEditorActionListiner" java-key="crc644a2a1913f48e06d8.CusotmOnEditorActionListiner" managed-key="Syncfusion.Maui.PdfViewer.CusotmOnEditorActionListiner" partial-assembly-qualified-name="Syncfusion.Maui.PdfViewer.CusotmOnEditorActionListiner, Syncfusion.Maui.PdfViewer" />
+    <type assembly-qualified-name="Syncfusion.Maui.PdfViewer.CustomPrintDocumentAdapter, Syncfusion.Maui.PdfViewer, Version=29.2.8.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="syncfusion.maui.pdfviewer.CustomPrintDocumentAdapter" java-key="crc644a2a1913f48e06d8.CustomPrintDocumentAdapter" managed-key="Syncfusion.Maui.PdfViewer.CustomPrintDocumentAdapter" partial-assembly-qualified-name="Syncfusion.Maui.PdfViewer.CustomPrintDocumentAdapter, Syncfusion.Maui.PdfViewer" />
+  </acw-types>
+</api>

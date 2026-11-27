@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "qmsaVkwJJ/etS3kg1ecX1TOZBrHZe9Tt66SYx0TRPIw=",
+  "Source": "EnheryaWebApi",
+  "BasePath": "_content/EnheryaWebApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

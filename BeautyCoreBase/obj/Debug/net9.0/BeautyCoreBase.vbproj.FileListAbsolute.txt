@@ -1,0 +1,16 @@
+C:\Projects\Repos\Enherya.Web.Api\BeautyCoreBase\bin\Debug\net9.0\BeautyCoreBase.deps.json
+C:\Projects\Repos\Enherya.Web.Api\BeautyCoreBase\bin\Debug\net9.0\BeautyCoreBase.dll
+C:\Projects\Repos\Enherya.Web.Api\BeautyCoreBase\bin\Debug\net9.0\BeautyCoreBase.pdb
+C:\Projects\Repos\Enherya.Web.Api\BeautyCoreBase\bin\Debug\net9.0\BeautyCoreDAL.dll
+C:\Projects\Repos\Enherya.Web.Api\BeautyCoreBase\bin\Debug\net9.0\BeautyCoreDAL.pdb
+C:\Projects\Repos\Enherya.Web.Api\BeautyCoreBase\obj\Debug\net9.0\BeautyCoreBase.vbproj.AssemblyReference.cache
+C:\Projects\Repos\Enherya.Web.Api\BeautyCoreBase\obj\Debug\net9.0\BeautyCoreBase.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Repos\Enherya.Web.Api\BeautyCoreBase\obj\Debug\net9.0\BeautyCoreBase.AssemblyInfoInputs.cache
+C:\Projects\Repos\Enherya.Web.Api\BeautyCoreBase\obj\Debug\net9.0\BeautyCoreBase.AssemblyInfo.vb
+C:\Projects\Repos\Enherya.Web.Api\BeautyCoreBase\obj\Debug\net9.0\BeautyCoreBase.vbproj.CoreCompileInputs.cache
+C:\Projects\Repos\Enherya.Web.Api\BeautyCoreBase\obj\Debug\net9.0\BeautyCoreBase.sourcelink.json
+C:\Projects\Repos\Enherya.Web.Api\BeautyCoreBase\obj\Debug\net9.0\BeautyCo.A0621C2F.Up2Date
+C:\Projects\Repos\Enherya.Web.Api\BeautyCoreBase\obj\Debug\net9.0\BeautyCoreBase.dll
+C:\Projects\Repos\Enherya.Web.Api\BeautyCoreBase\obj\Debug\net9.0\refint\BeautyCoreBase.dll
+C:\Projects\Repos\Enherya.Web.Api\BeautyCoreBase\obj\Debug\net9.0\BeautyCoreBase.pdb
+C:\Projects\Repos\Enherya.Web.Api\BeautyCoreBase\obj\Debug\net9.0\ref\BeautyCoreBase.dll

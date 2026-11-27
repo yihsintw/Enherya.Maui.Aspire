@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Windows Machine": {
+      "commandName": "Project",
+      "nativeDebugging": false
+    },
+    "../Enherya.Maui/Enherya.Maui.csproj": {
+      "commandName": "Project",
+      "nativeDebugging": false
+    }
+  }
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Enherya.Maui.Pages.Video.MediaPlayerWebPage"
+             Title="MediaPlayerWebPage">
+
+    <WebView x:Name="mediaPlayer" Source="http://192.168.1.200/video/740915309.mp4" />
+
+
+
+</ContentPage>  

@@ -1,0 +1,10 @@
+@EnheryaWebApi_HostAddress = http://localhost:5229
+
+GET {{EnheryaWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+
+GET {{EnheryaWebApi_HostAddress}}/Login/
+Accept: application/json
+
+###

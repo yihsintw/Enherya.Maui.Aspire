@@ -1,0 +1,8 @@
+C:\Projects\Repos\Enherya.Maui.Aspire\Enherya.Maui\wwwroot\index.html
+C:\Projects\Repos\Enherya.Maui.Aspire\Enherya.Maui\wwwroot\css\bootstrap\bootstrap.min.css.map
+C:\Projects\Repos\Enherya.Maui.Aspire\Enherya.Maui\wwwroot\css\bootstrap\bootstrap.min.css
+C:\Projects\Repos\Enherya.Maui.Aspire\Enherya.Maui\wwwroot\css\app.css
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\index.html

@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <!-- Ensure DOTNET_HOST_PATH is set for static web assets brotli task when not provided by the environment. -->
+    <DOTNET_HOST_PATH Condition="'$(DOTNET_HOST_PATH)' == '' and '$(OS)' == 'Windows_NT'">$(NetCoreRoot)dotnet.exe</DOTNET_HOST_PATH>
+    <DOTNET_HOST_PATH Condition="'$(DOTNET_HOST_PATH)' == '' and '$(OS)' != 'Windows_NT'">$(NetCoreRoot)dotnet</DOTNET_HOST_PATH>
+  </PropertyGroup>
+</Project>

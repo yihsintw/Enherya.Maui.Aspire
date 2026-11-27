@@ -1,0 +1,17 @@
+{
+  "version": 2,
+<<<<<<< HEAD
+  "dgSpecHash": "pBlLjbJ2JBw=",
+  "success": true,
+  "projectFilePath": "/Users/liny/Documents/Projects/Repos/Enherya.Maui.Aspire/Enherya.Maui/Enherya.Maui.csproj.ClientStub/Enherya.Maui.csproj.ClientStub.csproj",
+=======
+  "dgSpecHash": "1dbVExmpmRM=",
+  "success": true,
+  "projectFilePath": "/Users/liny/Documents/Projects/Repos/Enherya.Maui.Aspire/Enherya.Maui.csproj.ClientStub.disabled/Enherya.Maui.csproj.ClientStub.csproj",
+>>>>>>> d87782b (init update)
+  "expectedPackageFiles": [
+    "/Users/liny/.nuget/packages/microsoft.netcore.app.ref/8.0.22/microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "/Users/liny/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.22/microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}

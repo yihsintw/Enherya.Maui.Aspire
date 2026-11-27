@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Enherya.Maui\\Enherya.Maui.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\Enherya.Web.Api\\EnheryaWebApi\\EnheryaWebApi.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

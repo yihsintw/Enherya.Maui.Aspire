@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="maccatalyst-x64">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Enherya.Maui/bin/Release/net9.0-maccatalyst/maccatalyst-x64/Sentry.Bindings.Cocoa.resources.zip!/" />
+      <root url="jar://$PROJECT_DIR$/Enherya.Maui/bin/Release/net9.0-maccatalyst/maccatalyst-x64/libSkiaSharp.framework.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

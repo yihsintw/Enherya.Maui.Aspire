@@ -1,0 +1,269 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Razor">
+
+    <PropertyGroup>
+        <TargetFrameworks>net10.0-android;net10.0-ios;net10.0-maccatalyst</TargetFrameworks>
+        <TargetFrameworks Condition="$([MSBuild]::IsOSPlatform('windows'))">$(TargetFrameworks);net10.0-windows10.0.19041.0</TargetFrameworks>
+        <!-- Uncomment to also build the tizen app. You will need to install tizen by following this: https://github.com/Samsung/Tizen.NET -->
+        <!-- <TargetFrameworks>$(TargetFrameworks);net10.0-tizen</TargetFrameworks> -->
+
+        <!-- Note for MacCatalyst:
+            The default runtime is maccatalyst-x64, except in Release config, in which case the default is maccatalyst-x64;maccatalyst-arm64.
+            When specifying both architectures, use the plural <RuntimeIdentifiers> instead of the singular <RuntimeIdentifier>.
+            The Mac App Store will NOT accept apps with ONLY maccatalyst-arm64 indicated;
+            either BOTH runtimes must be indicated or ONLY macatalyst-x64. -->
+        <!-- For example: <RuntimeIdentifiers>maccatalyst-x64;maccatalyst-arm64</RuntimeIdentifiers> -->
+
+        <OutputType>Exe</OutputType>
+        <RootNamespace>Enherya.Maui</RootNamespace>
+        <UseMaui>true</UseMaui>
+        <SingleProject>true</SingleProject>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <EnableDefaultCssItems>false</EnableDefaultCssItems>
+        <Nullable>enable</Nullable>
+
+        <!-- Display name -->
+        <ApplicationTitle>元和雅行動版</ApplicationTitle>
+
+        <!-- App Identifier -->
+        <ApplicationId>com.enherya.enheryaportable</ApplicationId>
+
+        <!-- Versions -->
+        <ApplicationDisplayVersion>4.1</ApplicationDisplayVersion>
+        <ApplicationVersion>1</ApplicationVersion>
+
+        <!-- To develop, package, and publish an app to the Microsoft Store, see: https://aka.ms/MauiTemplateUnpackaged -->
+        <WindowsPackageType>None</WindowsPackageType>
+
+        <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">15.0</SupportedOSPlatformVersion>
+        <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'maccatalyst'">15.0</SupportedOSPlatformVersion>
+        <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">24.0</SupportedOSPlatformVersion>
+        <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.17763.0</SupportedOSPlatformVersion>
+        <TargetPlatformMinVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.17763.0</TargetPlatformMinVersion>
+        <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'tizen'">6.5</SupportedOSPlatformVersion>
+        <AndroidSigningKeyStore>enheryaportable.keystore</AndroidSigningKeyStore>
+        <PackageVersion>1.0.0</PackageVersion>
+    </PropertyGroup>
+
+    <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Debug|net10.0-android|AnyCPU'">
+      <ApplicationId>com.enherya.enheryaportable</ApplicationId>
+      <AndroidKeyStore>True</AndroidKeyStore>
+      <AndroidSigningStorePass>emc7382</AndroidSigningStorePass>
+      <AndroidSigningKeyAlias>enheryaportable</AndroidSigningKeyAlias>
+      <AndroidSigningKeyPass>emc7382</AndroidSigningKeyPass>
+    </PropertyGroup>
+
+    <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Debug|net10.0-ios|AnyCPU'">
+      <ApplicationId>com.enherya.enheryaportable</ApplicationId>
+    </PropertyGroup>
+
+    <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Debug|net10.0-maccatalyst|AnyCPU'">
+      <ApplicationId>com.enherya.enheryaportable</ApplicationId>
+    </PropertyGroup>
+
+    <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Debug|net10.0-windows10.0.19041.0|AnyCPU'">
+      <ApplicationId>com.enherya.enheryaportable</ApplicationId>
+    </PropertyGroup>
+
+    <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|net10.0-android|AnyCPU'">
+      <ApplicationId>com.enherya.enheryaportable</ApplicationId>
+      <AndroidKeyStore>True</AndroidKeyStore>
+      <AndroidSigningStorePass>emc7382</AndroidSigningStorePass>
+      <AndroidSigningKeyAlias>enheryaportable</AndroidSigningKeyAlias>
+      <AndroidSigningKeyPass>emc7382</AndroidSigningKeyPass>
+    </PropertyGroup>
+
+    <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|net10.0-ios|AnyCPU'">
+      <ApplicationId>com.enherya.enheryaportable</ApplicationId>
+    </PropertyGroup>
+
+    <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|net10.0-maccatalyst|AnyCPU'">
+      <ApplicationId>com.enherya.enheryaportable</ApplicationId>
+    </PropertyGroup>
+
+    <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|net10.0-windows10.0.19041.0|AnyCPU'">
+      <ApplicationId>com.enherya.enheryaportable</ApplicationId>
+    </PropertyGroup>
+
+	<!--<PropertyGroup>
+		<TargetFrameworks>net9.0</TargetFrameworks>
+		<PackageVersion>1.0.0</PackageVersion>
+		--><!-- Set only once here --><!--
+	</PropertyGroup>-->
+
+	<!--<PropertyGroup>
+		<TargetFrameworks>net9.0-ios;net9.0-android;net9.0-maccatalyst</TargetFrameworks>
+		--><!-- Remove any RuntimeIdentifier for iossimulator-x64 if referencing ASP.NET Core --><!--
+	</PropertyGroup>-->
+
+	<!--<PropertyGroup>
+		<MauiXamlInfaltor>SourceGen</MauiXamlInfaltor>
+		<EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
+	</PropertyGroup>-->
+	
+    <ItemGroup>
+        <!-- App Icon -->
+        <MauiIcon Include="Resources\AppIcon\appicon.svg" ForegroundFile="Resources\AppIcon\appiconfg.svg" Color="#512BD4" />
+
+        <!-- Splash Screen -->
+        <MauiSplashScreen Include="Resources\Splash\splash.svg" Color="#ffffff" BaseSize="256,256" />
+
+        <!-- Images -->
+        <MauiImage Include="Resources\Images\*" />
+        <MauiImage Update="Resources\Images\dotnet_bot.svg" BaseSize="168,208" />
+
+        <!-- Custom Fonts -->
+        <MauiFont Include="Resources\Fonts\*" />
+
+        <!-- Raw Assets (also remove the "Resources\Raw" prefix) -->
+        <MauiAsset Include="Resources\Raw\**" LogicalName="%(RecursiveDir)%(Filename)%(Extension)" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <AndroidResource Remove="PageModels\**" />
+      <AndroidResource Remove="Pages\**" />
+      <Compile Remove="PageModels\**" />
+      <Compile Remove="Pages\**" />
+      <Content Remove="PageModels\**" />
+      <Content Remove="Pages\**" />
+      <EmbeddedResource Remove="PageModels\**" />
+      <EmbeddedResource Remove="Pages\**" />
+      <MauiXaml Remove="PageModels\**" />
+      <MauiXaml Remove="Pages\**" />
+      <None Remove="PageModels\**" />
+      <None Remove="Pages\**" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <MauiFont Remove="Resources\Fonts\kaiu.ttf" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <MauiImage Remove="Resources\Images\dotnet_bot.png" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Remove="Platforms\Android\xml\network_security_config.xml" />
+      <None Remove="Resources\Images\dotnet_bot.png" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Compile Include="PageModels\AppShellViewModel.cs" />
+      <Compile Include="PageModels\BaseViewModel.cs" />
+      <Compile Include="PageModels\DocWebViewerViewModel.cs" />
+      <Compile Include="PageModels\LoginPageViewModel.cs" />
+      <Compile Include="PageModels\MedEduFormViewModel.cs" />
+      <Compile Include="PageModels\MedEduViewModel.cs" />
+      <Compile Include="PageModels\PdfViewerViewModel.cs" />
+      <Compile Include="Pages\DocViewer\DocWebViewer.xaml.cs">
+        <DependentUpon>DocWebViewer.xaml</DependentUpon>
+      </Compile>
+      <Compile Include="Pages\MedEduFormPage.xaml.cs" />
+      <Compile Include="Pages\MedEduPage.xaml.cs" />
+      <Compile Include="Pages\DocViewer\DocViewer.xaml.cs">
+        <DependentUpon>DocViewer.xaml</DependentUpon>
+      </Compile>
+      <Compile Include="Pages\Video\MediaPlayerPage.xaml.cs">
+        <DependentUpon>MediaPlayerPage.xaml</DependentUpon>
+      </Compile>
+      <Compile Include="Pages\Video\MediaPlayerWebPage.xaml.cs">
+        <DependentUpon>MediaPlayerWebPage.xaml</DependentUpon>
+      </Compile>
+    </ItemGroup>
+
+    <ItemGroup>
+      <AndroidResource Include="Platforms\Android\xml\network_security_config.xml">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </AndroidResource>
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Azure.Identity" Version="1.14.0" />
+        <PackageReference Include="CommunityToolkit.Maui" Version="11.0.0" />
+        <PackageReference Include="CommunityToolkit.Maui.MediaElement" Version="6.0.2" />
+        <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+        <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.0" />
+        <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="10.0.0" />
+        <PackageReference Include="Microsoft.Maui.Controls" Version="10.0.10" />
+        <PackageReference Include="Microsoft.AspNetCore.Components.WebView.Maui" Version="10.0.10" />
+        <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="10.0.0" />
+        <PackageReference Include="Microsoft.Maui.Core" Version="10.0.10" />
+        <PackageReference Include="Microsoft.Maui.Essentials" Version="10.0.10" />
+        <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+        <PackageReference Include="SampleBrowser.Maui.Base" Version="27.1.48" />
+        <PackageReference Include="Sentry.Maui" Version="5.9.0" />
+        <PackageReference Include="sqlite-net-pcl" Version="1.10.196-beta" />
+        <PackageReference Include="Syncfusion.Maui.DataGrid" Version="29.2.8" />
+        <PackageReference Include="Syncfusion.Maui.PdfViewer" Version="29.2.8" />
+        <PackageReference Include="Syncfusion.Maui.Popup" Version="29.2.8" />
+        <PackageReference Include="System.Formats.Asn1" Version="9.0.5" />
+        <PackageReference Include="System.Private.Uri" Version="4.3.2" />
+    </ItemGroup>
+
+    <!--<ItemGroup>
+      <Reference Include="BeautyCoreBase">
+        <HintPath>..\DepencyDLLs\net8.0\BeautyCoreBase.dll</HintPath>
+      </Reference>
+    </ItemGroup>-->
+
+    <ItemGroup>
+      <MauiXaml Update="AppShell.xaml">
+        <Generator>MSBuild:Compile</Generator>
+      </MauiXaml>
+      <MauiXaml Update="LoginPage.xaml">
+        <Generator>MSBuild:Compile</Generator>
+      </MauiXaml>
+      <MauiXaml Update="Resources\Styles\Colors.xaml">
+        <Generator>MSBuild:Compile</Generator>
+      </MauiXaml>
+      <MauiXaml Update="Resources\Styles\Styles.xaml">
+        <Generator>MSBuild:Compile</Generator>
+      </MauiXaml>
+      <MauiXaml Update="UserControl\FlyoutHeaderControl.xaml">
+        <Generator>MSBuild:Compile</Generator>
+      </MauiXaml>
+      <MauiXaml Update="UserControl\Signature\DrawPad.xaml">
+        <Generator>MSBuild:Compile</Generator>
+      </MauiXaml>
+      <MauiXaml Update="UserControl\Signature\ucSignaturePad.xaml">
+        <Generator>MSBuild:Compile</Generator>
+      </MauiXaml>
+    </ItemGroup>
+
+    <ItemGroup>
+      <MauiXaml Include="Pages\DocViewer\DocWebViewer.xaml">
+        <Generator>MSBuild:Compile</Generator>
+      </MauiXaml>
+      <MauiXaml Include="Pages\MedEduFormPage.xaml">
+        <Generator>MSBuild:Compile</Generator>
+      </MauiXaml>
+      <MauiXaml Include="Pages\MedEduPage.xaml">
+        <Generator>MSBuild:Compile</Generator>
+      </MauiXaml>
+	  <MauiXaml Include="Pages\DocViewer\DocViewer.xaml">
+		<Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+	  <MauiXaml Include="Pages\Video\MediaPlayerPage.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+	  <MauiXaml Include="Pages\Video\MediaPlayerWebPage.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+              </ItemGroup>
+
+    <ItemGroup>
+      <EmbeddedResource Include="Resources\Fonts\kaiu.ttf" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\BeautyCoreBase\BeautyCoreBase.csproj" />
+      <ProjectReference Include="..\BeautyCoreDAL\BeautyCoreDAL.csproj" />
+    </ItemGroup>
+
+    <!--<ItemGroup>
+      <Reference Include="BeautyCoreBase">
+        <HintPath>..\..\Enherya.Web.Api\BeautyCoreBase\bin\Debug\net9.0\BeautyCoreBase.dll</HintPath>
+      </Reference>
+    </ItemGroup>-->
+
+    
+</Project>
