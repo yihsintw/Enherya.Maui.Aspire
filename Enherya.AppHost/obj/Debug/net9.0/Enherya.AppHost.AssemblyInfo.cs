@@ -26,7 +26,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Enherya.AppHost")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f4ff533f0e42af8c37c7db721f469e5c801e489d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b98779d3fb6baba63c7a62fca38c7f17f7209c21")]
 [assembly: System.Reflection.AssemblyProductAttribute("Enherya.AppHost")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Enherya.AppHost")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
