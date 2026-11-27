@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BeautyCoreDAL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+07dbc7ffeb0d6422b41d0e0449666b103adee206")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ce561b8c7a077b7bddb533dedb586c1513f0071e")]
 [assembly: System.Reflection.AssemblyProductAttribute("BeautyCoreDAL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BeautyCoreDAL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
