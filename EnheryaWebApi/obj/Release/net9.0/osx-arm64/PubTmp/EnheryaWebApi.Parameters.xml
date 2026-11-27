@@ -1,6 +1,0 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<parameters>
-  <parameter name="IIS Web Application Name" description="" value="MAUI" tags="IisApp">
-    <parameterEntry kind="ProviderPath" scope="IisApp" match="^C:\\Projects\\Repos\\Enherya\.Web\.Api\\EnheryaWebApi\\obj\\Release\\net9\.0\\osx-arm64\\PubTmp\\Out\\$" />
-  </parameter>
-</parameters>

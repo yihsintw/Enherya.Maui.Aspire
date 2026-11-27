@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EnheryaWebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b98779d3fb6baba63c7a62fca38c7f17f7209c21")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+07dbc7ffeb0d6422b41d0e0449666b103adee206")]
 [assembly: System.Reflection.AssemblyProductAttribute("EnheryaWebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EnheryaWebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
