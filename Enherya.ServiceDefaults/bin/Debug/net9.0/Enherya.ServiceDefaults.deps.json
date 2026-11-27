@@ -9,11 +9,7 @@
       "Enherya.ServiceDefaults/1.0.0": {
         "dependencies": {
           "Microsoft.Extensions.Http.Resilience": "9.4.0",
-<<<<<<< HEAD
-          "Microsoft.Extensions.ServiceDiscovery": "9.5.0",
-=======
           "Microsoft.Extensions.ServiceDiscovery": "9.5.1",
->>>>>>> d87782b (init update)
           "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.12.0",
           "OpenTelemetry.Extensions.Hosting": "1.12.0",
           "OpenTelemetry.Instrumentation.AspNetCore": "1.12.0",
@@ -33,7 +29,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.AmbientMetadata.Application.dll": {
             "assemblyVersion": "9.4.0.0",
-            "fileVersion": "9.400.25.20705"
+            "fileVersion": "9.400.25.20705",
+            "localPath": "Microsoft.Extensions.AmbientMetadata.Application.dll"
           }
         }
       },
@@ -45,7 +42,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Compliance.Abstractions.dll": {
             "assemblyVersion": "9.4.0.0",
-            "fileVersion": "9.400.25.20705"
+            "fileVersion": "9.400.25.20705",
+            "localPath": "Microsoft.Extensions.Compliance.Abstractions.dll"
           }
         }
       },
@@ -57,7 +55,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Configuration.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.425.16305"
+            "fileVersion": "9.0.425.16305",
+            "localPath": "Microsoft.Extensions.Configuration.dll"
           }
         }
       },
@@ -68,7 +67,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Configuration.Abstractions.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.425.16305"
+            "fileVersion": "9.0.425.16305",
+            "localPath": "Microsoft.Extensions.Configuration.Abstractions.dll"
           }
         }
       },
@@ -79,7 +79,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Configuration.Binder.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.425.16305"
+            "fileVersion": "9.0.425.16305",
+            "localPath": "Microsoft.Extensions.Configuration.Binder.dll"
           }
         }
       },
@@ -90,7 +91,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.DependencyInjection.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.425.16305"
+            "fileVersion": "9.0.425.16305",
+            "localPath": "Microsoft.Extensions.DependencyInjection.dll"
           }
         }
       },
@@ -98,7 +100,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.425.16305"
+            "fileVersion": "9.0.425.16305",
+            "localPath": "Microsoft.Extensions.DependencyInjection.Abstractions.dll"
           }
         }
       },
@@ -109,7 +112,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.DependencyInjection.AutoActivation.dll": {
             "assemblyVersion": "9.4.0.0",
-            "fileVersion": "9.400.25.20705"
+            "fileVersion": "9.400.25.20705",
+            "localPath": "Microsoft.Extensions.DependencyInjection.AutoActivation.dll"
           }
         }
       },
@@ -122,7 +126,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Diagnostics.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.425.16305"
+            "fileVersion": "9.0.425.16305",
+            "localPath": "Microsoft.Extensions.Diagnostics.dll"
           }
         }
       },
@@ -134,7 +139,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Diagnostics.Abstractions.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.425.16305"
+            "fileVersion": "9.0.425.16305",
+            "localPath": "Microsoft.Extensions.Diagnostics.Abstractions.dll"
           }
         }
       },
@@ -145,14 +151,11 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Diagnostics.ExceptionSummarization.dll": {
             "assemblyVersion": "9.4.0.0",
-            "fileVersion": "9.400.25.20705"
+            "fileVersion": "9.400.25.20705",
+            "localPath": "Microsoft.Extensions.Diagnostics.ExceptionSummarization.dll"
           }
         }
       },
-<<<<<<< HEAD
-      "Microsoft.Extensions.Features/8.0.20": {},
-=======
->>>>>>> d87782b (init update)
       "Microsoft.Extensions.FileProviders.Abstractions/9.0.4": {
         "dependencies": {
           "Microsoft.Extensions.Primitives": "9.0.4"
@@ -160,7 +163,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.FileProviders.Abstractions.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.425.16305"
+            "fileVersion": "9.0.425.16305",
+            "localPath": "Microsoft.Extensions.FileProviders.Abstractions.dll"
           }
         }
       },
@@ -175,7 +179,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Hosting.Abstractions.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.425.16305"
+            "fileVersion": "9.0.425.16305",
+            "localPath": "Microsoft.Extensions.Hosting.Abstractions.dll"
           }
         }
       },
@@ -191,7 +196,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Http.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.425.16305"
+            "fileVersion": "9.0.425.16305",
+            "localPath": "Microsoft.Extensions.Http.dll"
           }
         }
       },
@@ -200,17 +206,13 @@
           "Microsoft.Extensions.DependencyInjection.AutoActivation": "9.4.0",
           "Microsoft.Extensions.Http": "9.0.4",
           "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.4",
-<<<<<<< HEAD
-          "Microsoft.Extensions.Telemetry": "9.4.0",
-          "System.IO.Pipelines": "9.0.4"
-=======
           "Microsoft.Extensions.Telemetry": "9.4.0"
->>>>>>> d87782b (init update)
         },
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Http.Diagnostics.dll": {
             "assemblyVersion": "9.4.0.0",
-            "fileVersion": "9.400.25.20705"
+            "fileVersion": "9.400.25.20705",
+            "localPath": "Microsoft.Extensions.Http.Diagnostics.dll"
           }
         }
       },
@@ -224,7 +226,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Http.Resilience.dll": {
             "assemblyVersion": "9.4.0.0",
-            "fileVersion": "9.400.25.20705"
+            "fileVersion": "9.400.25.20705",
+            "localPath": "Microsoft.Extensions.Http.Resilience.dll"
           }
         }
       },
@@ -237,7 +240,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Logging.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.425.16305"
+            "fileVersion": "9.0.425.16305",
+            "localPath": "Microsoft.Extensions.Logging.dll"
           }
         }
       },
@@ -248,7 +252,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Logging.Abstractions.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.425.16305"
+            "fileVersion": "9.0.425.16305",
+            "localPath": "Microsoft.Extensions.Logging.Abstractions.dll"
           }
         }
       },
@@ -266,7 +271,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Logging.Configuration.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.425.16305"
+            "fileVersion": "9.0.425.16305",
+            "localPath": "Microsoft.Extensions.Logging.Configuration.dll"
           }
         }
       },
@@ -274,7 +280,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.ObjectPool.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.425.16403"
+            "fileVersion": "9.0.425.16403",
+            "localPath": "Microsoft.Extensions.ObjectPool.dll"
           }
         }
       },
@@ -286,7 +293,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Options.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.425.16305"
+            "fileVersion": "9.0.425.16305",
+            "localPath": "Microsoft.Extensions.Options.dll"
           }
         }
       },
@@ -301,7 +309,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Options.ConfigurationExtensions.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.425.16305"
+            "fileVersion": "9.0.425.16305",
+            "localPath": "Microsoft.Extensions.Options.ConfigurationExtensions.dll"
           }
         }
       },
@@ -309,7 +318,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Primitives.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.425.16305"
+            "fileVersion": "9.0.425.16305",
+            "localPath": "Microsoft.Extensions.Primitives.dll"
           }
         }
       },
@@ -325,71 +335,44 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Resilience.dll": {
             "assemblyVersion": "9.4.0.0",
-            "fileVersion": "9.400.25.20705"
+            "fileVersion": "9.400.25.20705",
+            "localPath": "Microsoft.Extensions.Resilience.dll"
           }
         }
       },
-<<<<<<< HEAD
-      "Microsoft.Extensions.ServiceDiscovery/9.5.0": {
-=======
       "Microsoft.Extensions.ServiceDiscovery/9.5.1": {
->>>>>>> d87782b (init update)
         "dependencies": {
           "Microsoft.Extensions.Configuration.Abstractions": "9.0.4",
           "Microsoft.Extensions.Configuration.Binder": "9.0.4",
           "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.4",
-<<<<<<< HEAD
-          "Microsoft.Extensions.Features": "8.0.20",
-=======
->>>>>>> d87782b (init update)
           "Microsoft.Extensions.Http": "9.0.4",
           "Microsoft.Extensions.Logging.Abstractions": "9.0.4",
           "Microsoft.Extensions.Options": "9.0.4",
           "Microsoft.Extensions.Primitives": "9.0.4",
-<<<<<<< HEAD
-          "Microsoft.Extensions.ServiceDiscovery.Abstractions": "9.5.0"
-        },
-        "runtime": {
-          "lib/net8.0/Microsoft.Extensions.ServiceDiscovery.dll": {
-            "assemblyVersion": "9.5.0.0",
-            "fileVersion": "9.500.25.47407"
-          }
-        }
-      },
-      "Microsoft.Extensions.ServiceDiscovery.Abstractions/9.5.0": {
-=======
           "Microsoft.Extensions.ServiceDiscovery.Abstractions": "9.5.1"
         },
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.ServiceDiscovery.dll": {
             "assemblyVersion": "9.5.1.0",
-            "fileVersion": "9.500.125.50211"
+            "fileVersion": "9.500.125.50211",
+            "localPath": "Microsoft.Extensions.ServiceDiscovery.dll"
           }
         }
       },
       "Microsoft.Extensions.ServiceDiscovery.Abstractions/9.5.1": {
->>>>>>> d87782b (init update)
         "dependencies": {
           "Microsoft.Extensions.Configuration.Abstractions": "9.0.4",
           "Microsoft.Extensions.Configuration.Binder": "9.0.4",
           "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.4",
-<<<<<<< HEAD
-          "Microsoft.Extensions.Features": "8.0.20",
-=======
->>>>>>> d87782b (init update)
           "Microsoft.Extensions.Logging.Abstractions": "9.0.4",
           "Microsoft.Extensions.Options": "9.0.4",
           "Microsoft.Extensions.Primitives": "9.0.4"
         },
         "runtime": {
           "lib/net8.0/Microsoft.Extensions.ServiceDiscovery.Abstractions.dll": {
-<<<<<<< HEAD
-            "assemblyVersion": "9.5.0.0",
-            "fileVersion": "9.500.25.47407"
-=======
             "assemblyVersion": "9.5.1.0",
-            "fileVersion": "9.500.125.50211"
->>>>>>> d87782b (init update)
+            "fileVersion": "9.500.125.50211",
+            "localPath": "Microsoft.Extensions.ServiceDiscovery.Abstractions.dll"
           }
         }
       },
@@ -404,7 +387,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Telemetry.dll": {
             "assemblyVersion": "9.4.0.0",
-            "fileVersion": "9.400.25.20705"
+            "fileVersion": "9.400.25.20705",
+            "localPath": "Microsoft.Extensions.Telemetry.dll"
           }
         }
       },
@@ -418,7 +402,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Telemetry.Abstractions.dll": {
             "assemblyVersion": "9.4.0.0",
-            "fileVersion": "9.400.25.20705"
+            "fileVersion": "9.400.25.20705",
+            "localPath": "Microsoft.Extensions.Telemetry.Abstractions.dll"
           }
         }
       },
@@ -431,21 +416,17 @@
         "runtime": {
           "lib/net9.0/OpenTelemetry.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.12.0.1644"
+            "fileVersion": "1.12.0.1644",
+            "localPath": "OpenTelemetry.dll"
           }
         }
       },
       "OpenTelemetry.Api/1.12.0": {
-<<<<<<< HEAD
-        "dependencies": {
-          "System.Diagnostics.DiagnosticSource": "9.0.0"
-        },
-=======
->>>>>>> d87782b (init update)
         "runtime": {
           "lib/net9.0/OpenTelemetry.Api.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.12.0.1644"
+            "fileVersion": "1.12.0.1644",
+            "localPath": "OpenTelemetry.Api.dll"
           }
         }
       },
@@ -457,7 +438,8 @@
         "runtime": {
           "lib/net9.0/OpenTelemetry.Api.ProviderBuilderExtensions.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.12.0.1644"
+            "fileVersion": "1.12.0.1644",
+            "localPath": "OpenTelemetry.Api.ProviderBuilderExtensions.dll"
           }
         }
       },
@@ -468,7 +450,8 @@
         "runtime": {
           "lib/net9.0/OpenTelemetry.Exporter.OpenTelemetryProtocol.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.12.0.1644"
+            "fileVersion": "1.12.0.1644",
+            "localPath": "OpenTelemetry.Exporter.OpenTelemetryProtocol.dll"
           }
         }
       },
@@ -480,7 +463,8 @@
         "runtime": {
           "lib/net9.0/OpenTelemetry.Extensions.Hosting.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.12.0.1644"
+            "fileVersion": "1.12.0.1644",
+            "localPath": "OpenTelemetry.Extensions.Hosting.dll"
           }
         }
       },
@@ -491,7 +475,8 @@
         "runtime": {
           "lib/net8.0/OpenTelemetry.Instrumentation.AspNetCore.dll": {
             "assemblyVersion": "1.12.0.490",
-            "fileVersion": "1.12.0.490"
+            "fileVersion": "1.12.0.490",
+            "localPath": "OpenTelemetry.Instrumentation.AspNetCore.dll"
           }
         }
       },
@@ -504,7 +489,8 @@
         "runtime": {
           "lib/net8.0/OpenTelemetry.Instrumentation.Http.dll": {
             "assemblyVersion": "1.12.0.493",
-            "fileVersion": "1.12.0.493"
+            "fileVersion": "1.12.0.493",
+            "localPath": "OpenTelemetry.Instrumentation.Http.dll"
           }
         }
       },
@@ -515,7 +501,8 @@
         "runtime": {
           "lib/net8.0/OpenTelemetry.Instrumentation.Runtime.dll": {
             "assemblyVersion": "1.12.0.496",
-            "fileVersion": "1.12.0.496"
+            "fileVersion": "1.12.0.496",
+            "localPath": "OpenTelemetry.Instrumentation.Runtime.dll"
           }
         }
       },
@@ -523,7 +510,8 @@
         "runtime": {
           "lib/net8.0/Polly.Core.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.4.2.3950"
+            "fileVersion": "8.4.2.3950",
+            "localPath": "Polly.Core.dll"
           }
         }
       },
@@ -536,33 +524,23 @@
         "runtime": {
           "lib/net8.0/Polly.Extensions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.4.2.3950"
+            "fileVersion": "8.4.2.3950",
+            "localPath": "Polly.Extensions.dll"
           }
         }
       },
       "Polly.RateLimiting/8.4.2": {
         "dependencies": {
-<<<<<<< HEAD
-          "Polly.Core": "8.4.2",
-          "System.Threading.RateLimiting": "8.0.0"
-=======
           "Polly.Core": "8.4.2"
->>>>>>> d87782b (init update)
         },
         "runtime": {
           "lib/net8.0/Polly.RateLimiting.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.4.2.3950"
+            "fileVersion": "8.4.2.3950",
+            "localPath": "Polly.RateLimiting.dll"
           }
         }
-<<<<<<< HEAD
-      },
-      "System.Diagnostics.DiagnosticSource/9.0.0": {},
-      "System.IO.Pipelines/9.0.4": {},
-      "System.Threading.RateLimiting/8.0.0": {}
-=======
       }
->>>>>>> d87782b (init update)
     }
   },
   "libraries": {
@@ -648,16 +626,6 @@
       "path": "microsoft.extensions.diagnostics.exceptionsummarization/9.4.0",
       "hashPath": "microsoft.extensions.diagnostics.exceptionsummarization.9.4.0.nupkg.sha512"
     },
-<<<<<<< HEAD
-    "Microsoft.Extensions.Features/8.0.20": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-3YCswjRwDom5KEyCfdPfyfKxKOVXairlyjNLJ48BG1YIs6GP2RNbK36rZY7myOkW64kjAaZTXMY7ruscqasDew==",
-      "path": "microsoft.extensions.features/8.0.20",
-      "hashPath": "microsoft.extensions.features.8.0.20.nupkg.sha512"
-    },
-=======
->>>>>>> d87782b (init update)
     "Microsoft.Extensions.FileProviders.Abstractions/9.0.4": {
       "type": "package",
       "serviceable": true,
@@ -749,21 +717,6 @@
       "path": "microsoft.extensions.resilience/9.4.0",
       "hashPath": "microsoft.extensions.resilience.9.4.0.nupkg.sha512"
     },
-<<<<<<< HEAD
-    "Microsoft.Extensions.ServiceDiscovery/9.5.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-Fj/yZriF1f9XV0xy30cCM6OXfGMwx40Irhf+zM6cREf6W1OvFjnzDKnGS/kSKPqr579PdFkXd5s8uDRIXr8N4g==",
-      "path": "microsoft.extensions.servicediscovery/9.5.0",
-      "hashPath": "microsoft.extensions.servicediscovery.9.5.0.nupkg.sha512"
-    },
-    "Microsoft.Extensions.ServiceDiscovery.Abstractions/9.5.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-uPSUz9kPHe0vm0YQFIKJebxhTH5FrG51qGvquRntE87Z3tDKEGjQMWsxKog/RqhB0YO8OYn0F7jRxnTJlj3KvQ==",
-      "path": "microsoft.extensions.servicediscovery.abstractions/9.5.0",
-      "hashPath": "microsoft.extensions.servicediscovery.abstractions.9.5.0.nupkg.sha512"
-=======
     "Microsoft.Extensions.ServiceDiscovery/9.5.1": {
       "type": "package",
       "serviceable": true,
@@ -777,7 +730,6 @@
       "sha512": "sha512-WX+iYR4xGXheNA0VErmNKsvscsqEdlo2fIcE+PjFznS83xn5wUm3311gy6+MWHmY1Eeo030SpVKUyPg040YffA==",
       "path": "microsoft.extensions.servicediscovery.abstractions/9.5.1",
       "hashPath": "microsoft.extensions.servicediscovery.abstractions.9.5.1.nupkg.sha512"
->>>>>>> d87782b (init update)
     },
     "Microsoft.Extensions.Telemetry/9.4.0": {
       "type": "package",
@@ -869,30 +821,6 @@
       "sha512": "sha512-ehTImQ/eUyO07VYW2WvwSmU9rRH200SKJ/3jku9rOkyWE0A2JxNFmAVms8dSn49QLSjmjFRRSgfNyOgr/2PSmA==",
       "path": "polly.ratelimiting/8.4.2",
       "hashPath": "polly.ratelimiting.8.4.2.nupkg.sha512"
-<<<<<<< HEAD
-    },
-    "System.Diagnostics.DiagnosticSource/9.0.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-ddppcFpnbohLWdYKr/ZeLZHmmI+DXFgZ3Snq+/E7SwcdW4UnvxmaugkwGywvGVWkHPGCSZjCP+MLzu23AL5SDw==",
-      "path": "system.diagnostics.diagnosticsource/9.0.0",
-      "hashPath": "system.diagnostics.diagnosticsource.9.0.0.nupkg.sha512"
-    },
-    "System.IO.Pipelines/9.0.4": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-luF2Xba+lTe2GOoNQdZLe8q7K6s7nSpWZl9jIwWNMszN4/Yv0lmxk9HISgMmwdyZ83i3UhAGXaSY9o6IJBUuuA==",
-      "path": "system.io.pipelines/9.0.4",
-      "hashPath": "system.io.pipelines.9.0.4.nupkg.sha512"
-    },
-    "System.Threading.RateLimiting/8.0.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-7mu9v0QDv66ar3DpGSZHg9NuNcxDaaAcnMULuZlaTpP9+hwXhrxNGsF5GmLkSHxFdb5bBc1TzeujsRgTrPWi+Q==",
-      "path": "system.threading.ratelimiting/8.0.0",
-      "hashPath": "system.threading.ratelimiting.8.0.0.nupkg.sha512"
-=======
->>>>>>> d87782b (init update)
     }
   }
 }

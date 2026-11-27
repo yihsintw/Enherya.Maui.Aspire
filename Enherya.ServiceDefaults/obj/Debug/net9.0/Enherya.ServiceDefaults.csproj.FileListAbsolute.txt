@@ -66,3 +66,4 @@ C:/Projects/Repos/Enherya.Maui.Aspire/Enherya.ServiceDefaults/obj/Debug/net9.0/r
 /Users/liny/Documents/Projects/Repos/Enherya.Maui.Aspire/Enherya.ServiceDefaults/obj/Debug/net9.0/Enherya.ServiceDefaults.pdb
 /Users/liny/Documents/Projects/Repos/Enherya.Maui.Aspire/Enherya.ServiceDefaults/obj/Debug/net9.0/ref/Enherya.ServiceDefaults.dll
 >>>>>>> d87782b (init update)
+C:\Projects\Repos\Enherya.Maui.Aspire\Enherya.ServiceDefaults\obj\Debug\net9.0\Enherya..5D6CDA3C.Up2Date

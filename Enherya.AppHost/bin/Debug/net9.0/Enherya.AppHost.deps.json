@@ -10,11 +10,7 @@
         "dependencies": {
           "Aspire.Hosting": "9.5.1",
           "Aspire.Hosting.AppHost": "9.5.1",
-<<<<<<< HEAD
           "AspireMobile.Hosting": "0.7.98-beta-g17912f816c"
-=======
-          "AspireMobile.Hosting": "0.7.130-beta"
->>>>>>> d87782b (init update)
         },
         "runtime": {
           "Enherya.AppHost.dll": {}
@@ -48,48 +44,62 @@
         "runtime": {
           "lib/net8.0/Aspire.Hosting.dll": {
             "assemblyVersion": "9.5.1.0",
-            "fileVersion": "9.500.125.50211"
+            "fileVersion": "9.500.125.50211",
+            "localPath": "Aspire.Hosting.dll"
           }
         },
         "resources": {
           "lib/net8.0/cs/Aspire.Hosting.resources.dll": {
-            "locale": "cs"
+            "locale": "cs",
+            "localPath": "cs/Aspire.Hosting.resources.dll"
           },
           "lib/net8.0/de/Aspire.Hosting.resources.dll": {
-            "locale": "de"
+            "locale": "de",
+            "localPath": "de/Aspire.Hosting.resources.dll"
           },
           "lib/net8.0/es/Aspire.Hosting.resources.dll": {
-            "locale": "es"
+            "locale": "es",
+            "localPath": "es/Aspire.Hosting.resources.dll"
           },
           "lib/net8.0/fr/Aspire.Hosting.resources.dll": {
-            "locale": "fr"
+            "locale": "fr",
+            "localPath": "fr/Aspire.Hosting.resources.dll"
           },
           "lib/net8.0/it/Aspire.Hosting.resources.dll": {
-            "locale": "it"
+            "locale": "it",
+            "localPath": "it/Aspire.Hosting.resources.dll"
           },
           "lib/net8.0/ja/Aspire.Hosting.resources.dll": {
-            "locale": "ja"
+            "locale": "ja",
+            "localPath": "ja/Aspire.Hosting.resources.dll"
           },
           "lib/net8.0/ko/Aspire.Hosting.resources.dll": {
-            "locale": "ko"
+            "locale": "ko",
+            "localPath": "ko/Aspire.Hosting.resources.dll"
           },
           "lib/net8.0/pl/Aspire.Hosting.resources.dll": {
-            "locale": "pl"
+            "locale": "pl",
+            "localPath": "pl/Aspire.Hosting.resources.dll"
           },
           "lib/net8.0/pt-BR/Aspire.Hosting.resources.dll": {
-            "locale": "pt-BR"
+            "locale": "pt-BR",
+            "localPath": "pt-BR/Aspire.Hosting.resources.dll"
           },
           "lib/net8.0/ru/Aspire.Hosting.resources.dll": {
-            "locale": "ru"
+            "locale": "ru",
+            "localPath": "ru/Aspire.Hosting.resources.dll"
           },
           "lib/net8.0/tr/Aspire.Hosting.resources.dll": {
-            "locale": "tr"
+            "locale": "tr",
+            "localPath": "tr/Aspire.Hosting.resources.dll"
           },
           "lib/net8.0/zh-Hans/Aspire.Hosting.resources.dll": {
-            "locale": "zh-Hans"
+            "locale": "zh-Hans",
+            "localPath": "zh-Hans/Aspire.Hosting.resources.dll"
           },
           "lib/net8.0/zh-Hant/Aspire.Hosting.resources.dll": {
-            "locale": "zh-Hant"
+            "locale": "zh-Hant",
+            "localPath": "zh-Hant/Aspire.Hosting.resources.dll"
           }
         }
       },
@@ -122,15 +132,12 @@
         "runtime": {
           "lib/net9.0/Aspire.Hosting.AppHost.dll": {
             "assemblyVersion": "9.5.1.0",
-            "fileVersion": "9.500.125.50211"
+            "fileVersion": "9.500.125.50211",
+            "localPath": "Aspire.Hosting.AppHost.dll"
           }
         }
       },
-<<<<<<< HEAD
       "AspireMobile.Hosting/0.7.98-beta-g17912f816c": {
-=======
-      "AspireMobile.Hosting/0.7.130-beta": {
->>>>>>> d87782b (init update)
         "dependencies": {
           "Aspire.Hosting": "9.5.1",
           "Microsoft.Extensions.Hosting": "9.0.9",
@@ -139,11 +146,8 @@
         "runtime": {
           "lib/net8.0/AspireMobile.Hosting.dll": {
             "assemblyVersion": "0.7.0.0",
-<<<<<<< HEAD
-            "fileVersion": "0.7.98.6033"
-=======
-            "fileVersion": "0.7.130.61468"
->>>>>>> d87782b (init update)
+            "fileVersion": "0.7.98.6033",
+            "localPath": "AspireMobile.Hosting.dll"
           }
         }
       },
@@ -155,7 +159,8 @@
         "runtime": {
           "lib/net8.0/HealthChecks.Uris.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.0.0"
+            "fileVersion": "9.0.0.0",
+            "localPath": "HealthChecks.Uris.dll"
           }
         }
       },
@@ -163,7 +168,8 @@
         "runtime": {
           "lib/netstandard2.1/Fractions.dll": {
             "assemblyVersion": "7.3.0.0",
-            "fileVersion": "7.3.0.0"
+            "fileVersion": "7.3.0.0",
+            "localPath": "Fractions.dll"
           }
         }
       },
@@ -171,7 +177,8 @@
         "runtime": {
           "lib/net5.0/Google.Protobuf.dll": {
             "assemblyVersion": "3.32.0.0",
-            "fileVersion": "3.32.0.0"
+            "fileVersion": "3.32.0.0",
+            "localPath": "Google.Protobuf.dll"
           }
         }
       },
@@ -188,7 +195,8 @@
         "runtime": {
           "lib/net9.0/Grpc.AspNetCore.Server.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.71.0.0"
+            "fileVersion": "2.71.0.0",
+            "localPath": "Grpc.AspNetCore.Server.dll"
           }
         }
       },
@@ -200,7 +208,8 @@
         "runtime": {
           "lib/net9.0/Grpc.AspNetCore.Server.ClientFactory.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.71.0.0"
+            "fileVersion": "2.71.0.0",
+            "localPath": "Grpc.AspNetCore.Server.ClientFactory.dll"
           }
         }
       },
@@ -208,7 +217,8 @@
         "runtime": {
           "lib/netstandard2.1/Grpc.Core.Api.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.71.0.0"
+            "fileVersion": "2.71.0.0",
+            "localPath": "Grpc.Core.Api.dll"
           }
         }
       },
@@ -220,7 +230,8 @@
         "runtime": {
           "lib/net8.0/Grpc.Net.Client.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.71.0.0"
+            "fileVersion": "2.71.0.0",
+            "localPath": "Grpc.Net.Client.dll"
           }
         }
       },
@@ -232,7 +243,8 @@
         "runtime": {
           "lib/net8.0/Grpc.Net.ClientFactory.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.71.0.0"
+            "fileVersion": "2.71.0.0",
+            "localPath": "Grpc.Net.ClientFactory.dll"
           }
         }
       },
@@ -243,7 +255,8 @@
         "runtime": {
           "lib/net8.0/Grpc.Net.Common.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.71.0.0"
+            "fileVersion": "2.71.0.0",
+            "localPath": "Grpc.Net.Common.dll"
           }
         }
       },
@@ -251,7 +264,8 @@
         "runtime": {
           "lib/net6.0/Humanizer.dll": {
             "assemblyVersion": "2.14.0.0",
-            "fileVersion": "2.14.1.48190"
+            "fileVersion": "2.14.1.48190",
+            "localPath": "Humanizer.dll"
           }
         }
       },
@@ -259,7 +273,8 @@
         "runtime": {
           "lib/net9.0/Json.More.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.1.0.0"
+            "fileVersion": "2.1.0.0",
+            "localPath": "Json.More.dll"
           }
         }
       },
@@ -270,7 +285,8 @@
         "runtime": {
           "lib/net9.0/JsonPatch.Net.dll": {
             "assemblyVersion": "3.0.0.0",
-            "fileVersion": "3.3.0.0"
+            "fileVersion": "3.3.0.0",
+            "localPath": "JsonPatch.Net.dll"
           }
         }
       },
@@ -282,7 +298,8 @@
         "runtime": {
           "lib/net9.0/JsonPointer.Net.dll": {
             "assemblyVersion": "5.0.0.0",
-            "fileVersion": "5.2.0.0"
+            "fileVersion": "5.2.0.0",
+            "localPath": "JsonPointer.Net.dll"
           }
         }
       },
@@ -294,7 +311,8 @@
         "runtime": {
           "lib/net9.0/KubernetesClient.dll": {
             "assemblyVersion": "17.0.0.0",
-            "fileVersion": "17.0.14.27055"
+            "fileVersion": "17.0.14.27055",
+            "localPath": "KubernetesClient.dll"
           }
         }
       },
@@ -306,7 +324,8 @@
         "runtime": {
           "lib/net6.0/MessagePack.dll": {
             "assemblyVersion": "2.5.0.0",
-            "fileVersion": "2.5.192.54228"
+            "fileVersion": "2.5.192.54228",
+            "localPath": "MessagePack.dll"
           }
         }
       },
@@ -314,7 +333,8 @@
         "runtime": {
           "lib/netstandard2.0/MessagePack.Annotations.dll": {
             "assemblyVersion": "2.5.0.0",
-            "fileVersion": "2.5.192.54228"
+            "fileVersion": "2.5.192.54228",
+            "localPath": "MessagePack.Annotations.dll"
           }
         }
       },
@@ -326,7 +346,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Configuration.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Configuration.dll"
           }
         }
       },
@@ -337,7 +358,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Configuration.Abstractions.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Configuration.Abstractions.dll"
           }
         }
       },
@@ -348,7 +370,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Configuration.Binder.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Configuration.Binder.dll"
           }
         }
       },
@@ -360,7 +383,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Configuration.CommandLine.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Configuration.CommandLine.dll"
           }
         }
       },
@@ -372,7 +396,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Configuration.EnvironmentVariables.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Configuration.EnvironmentVariables.dll"
           }
         }
       },
@@ -387,7 +412,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Configuration.FileExtensions.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Configuration.FileExtensions.dll"
           }
         }
       },
@@ -401,7 +427,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Configuration.Json.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Configuration.Json.dll"
           }
         }
       },
@@ -415,7 +442,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Configuration.UserSecrets.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Configuration.UserSecrets.dll"
           }
         }
       },
@@ -426,7 +454,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.DependencyInjection.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.DependencyInjection.dll"
           }
         }
       },
@@ -434,7 +463,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.DependencyInjection.Abstractions.dll"
           }
         }
       },
@@ -447,7 +477,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Diagnostics.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Diagnostics.dll"
           }
         }
       },
@@ -459,7 +490,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Diagnostics.Abstractions.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Diagnostics.Abstractions.dll"
           }
         }
       },
@@ -473,7 +505,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Diagnostics.HealthChecks.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.42003"
+            "fileVersion": "9.0.925.42003",
+            "localPath": "Microsoft.Extensions.Diagnostics.HealthChecks.dll"
           }
         }
       },
@@ -481,7 +514,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.42003"
+            "fileVersion": "9.0.925.42003",
+            "localPath": "Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll"
           }
         }
       },
@@ -492,7 +526,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.FileProviders.Abstractions.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.FileProviders.Abstractions.dll"
           }
         }
       },
@@ -505,7 +540,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.FileProviders.Physical.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.FileProviders.Physical.dll"
           }
         }
       },
@@ -513,7 +549,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.FileSystemGlobbing.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.FileSystemGlobbing.dll"
           }
         }
       },
@@ -545,7 +582,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Hosting.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Hosting.dll"
           }
         }
       },
@@ -560,7 +598,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Hosting.Abstractions.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Hosting.Abstractions.dll"
           }
         }
       },
@@ -576,7 +615,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Http.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Http.dll"
           }
         }
       },
@@ -589,7 +629,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Logging.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Logging.dll"
           }
         }
       },
@@ -600,7 +641,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Logging.Abstractions.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Logging.Abstractions.dll"
           }
         }
       },
@@ -618,7 +660,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Logging.Configuration.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Logging.Configuration.dll"
           }
         }
       },
@@ -633,7 +676,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Logging.Console.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Logging.Console.dll"
           }
         }
       },
@@ -646,7 +690,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Logging.Debug.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Logging.Debug.dll"
           }
         }
       },
@@ -661,7 +706,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Logging.EventLog.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Logging.EventLog.dll"
           }
         }
       },
@@ -676,7 +722,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Logging.EventSource.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Logging.EventSource.dll"
           }
         }
       },
@@ -688,7 +735,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Options.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Options.dll"
           }
         }
       },
@@ -703,7 +751,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Options.ConfigurationExtensions.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Options.ConfigurationExtensions.dll"
           }
         }
       },
@@ -711,7 +760,8 @@
         "runtime": {
           "lib/net9.0/Microsoft.Extensions.Primitives.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "Microsoft.Extensions.Primitives.dll"
           }
         }
       },
@@ -719,7 +769,8 @@
         "runtime": {
           "lib/net7.0/Microsoft.NET.StringTools.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "17.6.3.22601"
+            "fileVersion": "17.6.3.22601",
+            "localPath": "Microsoft.NET.StringTools.dll"
           }
         }
       },
@@ -730,48 +781,62 @@
         "runtime": {
           "lib/net8.0/Microsoft.VisualStudio.Threading.dll": {
             "assemblyVersion": "17.13.0.0",
-            "fileVersion": "17.13.61.36374"
+            "fileVersion": "17.13.61.36374",
+            "localPath": "Microsoft.VisualStudio.Threading.dll"
           }
         },
         "resources": {
           "lib/net8.0/cs/Microsoft.VisualStudio.Threading.resources.dll": {
-            "locale": "cs"
+            "locale": "cs",
+            "localPath": "cs/Microsoft.VisualStudio.Threading.resources.dll"
           },
           "lib/net8.0/de/Microsoft.VisualStudio.Threading.resources.dll": {
-            "locale": "de"
+            "locale": "de",
+            "localPath": "de/Microsoft.VisualStudio.Threading.resources.dll"
           },
           "lib/net8.0/es/Microsoft.VisualStudio.Threading.resources.dll": {
-            "locale": "es"
+            "locale": "es",
+            "localPath": "es/Microsoft.VisualStudio.Threading.resources.dll"
           },
           "lib/net8.0/fr/Microsoft.VisualStudio.Threading.resources.dll": {
-            "locale": "fr"
+            "locale": "fr",
+            "localPath": "fr/Microsoft.VisualStudio.Threading.resources.dll"
           },
           "lib/net8.0/it/Microsoft.VisualStudio.Threading.resources.dll": {
-            "locale": "it"
+            "locale": "it",
+            "localPath": "it/Microsoft.VisualStudio.Threading.resources.dll"
           },
           "lib/net8.0/ja/Microsoft.VisualStudio.Threading.resources.dll": {
-            "locale": "ja"
+            "locale": "ja",
+            "localPath": "ja/Microsoft.VisualStudio.Threading.resources.dll"
           },
           "lib/net8.0/ko/Microsoft.VisualStudio.Threading.resources.dll": {
-            "locale": "ko"
+            "locale": "ko",
+            "localPath": "ko/Microsoft.VisualStudio.Threading.resources.dll"
           },
           "lib/net8.0/pl/Microsoft.VisualStudio.Threading.resources.dll": {
-            "locale": "pl"
+            "locale": "pl",
+            "localPath": "pl/Microsoft.VisualStudio.Threading.resources.dll"
           },
           "lib/net8.0/pt-BR/Microsoft.VisualStudio.Threading.resources.dll": {
-            "locale": "pt-BR"
+            "locale": "pt-BR",
+            "localPath": "pt-BR/Microsoft.VisualStudio.Threading.resources.dll"
           },
           "lib/net8.0/ru/Microsoft.VisualStudio.Threading.resources.dll": {
-            "locale": "ru"
+            "locale": "ru",
+            "localPath": "ru/Microsoft.VisualStudio.Threading.resources.dll"
           },
           "lib/net8.0/tr/Microsoft.VisualStudio.Threading.resources.dll": {
-            "locale": "tr"
+            "locale": "tr",
+            "localPath": "tr/Microsoft.VisualStudio.Threading.resources.dll"
           },
           "lib/net8.0/zh-Hans/Microsoft.VisualStudio.Threading.resources.dll": {
-            "locale": "zh-Hans"
+            "locale": "zh-Hans",
+            "localPath": "zh-Hans/Microsoft.VisualStudio.Threading.resources.dll"
           },
           "lib/net8.0/zh-Hant/Microsoft.VisualStudio.Threading.resources.dll": {
-            "locale": "zh-Hant"
+            "locale": "zh-Hant",
+            "localPath": "zh-Hant/Microsoft.VisualStudio.Threading.resources.dll"
           }
         }
       },
@@ -779,48 +844,62 @@
         "runtime": {
           "lib/net6.0/Microsoft.VisualStudio.Validation.dll": {
             "assemblyVersion": "17.8.0.0",
-            "fileVersion": "17.8.8.15457"
+            "fileVersion": "17.8.8.15457",
+            "localPath": "Microsoft.VisualStudio.Validation.dll"
           }
         },
         "resources": {
           "lib/net6.0/cs/Microsoft.VisualStudio.Validation.resources.dll": {
-            "locale": "cs"
+            "locale": "cs",
+            "localPath": "cs/Microsoft.VisualStudio.Validation.resources.dll"
           },
           "lib/net6.0/de/Microsoft.VisualStudio.Validation.resources.dll": {
-            "locale": "de"
+            "locale": "de",
+            "localPath": "de/Microsoft.VisualStudio.Validation.resources.dll"
           },
           "lib/net6.0/es/Microsoft.VisualStudio.Validation.resources.dll": {
-            "locale": "es"
+            "locale": "es",
+            "localPath": "es/Microsoft.VisualStudio.Validation.resources.dll"
           },
           "lib/net6.0/fr/Microsoft.VisualStudio.Validation.resources.dll": {
-            "locale": "fr"
+            "locale": "fr",
+            "localPath": "fr/Microsoft.VisualStudio.Validation.resources.dll"
           },
           "lib/net6.0/it/Microsoft.VisualStudio.Validation.resources.dll": {
-            "locale": "it"
+            "locale": "it",
+            "localPath": "it/Microsoft.VisualStudio.Validation.resources.dll"
           },
           "lib/net6.0/ja/Microsoft.VisualStudio.Validation.resources.dll": {
-            "locale": "ja"
+            "locale": "ja",
+            "localPath": "ja/Microsoft.VisualStudio.Validation.resources.dll"
           },
           "lib/net6.0/ko/Microsoft.VisualStudio.Validation.resources.dll": {
-            "locale": "ko"
+            "locale": "ko",
+            "localPath": "ko/Microsoft.VisualStudio.Validation.resources.dll"
           },
           "lib/net6.0/pl/Microsoft.VisualStudio.Validation.resources.dll": {
-            "locale": "pl"
+            "locale": "pl",
+            "localPath": "pl/Microsoft.VisualStudio.Validation.resources.dll"
           },
           "lib/net6.0/pt-BR/Microsoft.VisualStudio.Validation.resources.dll": {
-            "locale": "pt-BR"
+            "locale": "pt-BR",
+            "localPath": "pt-BR/Microsoft.VisualStudio.Validation.resources.dll"
           },
           "lib/net6.0/ru/Microsoft.VisualStudio.Validation.resources.dll": {
-            "locale": "ru"
+            "locale": "ru",
+            "localPath": "ru/Microsoft.VisualStudio.Validation.resources.dll"
           },
           "lib/net6.0/tr/Microsoft.VisualStudio.Validation.resources.dll": {
-            "locale": "tr"
+            "locale": "tr",
+            "localPath": "tr/Microsoft.VisualStudio.Validation.resources.dll"
           },
           "lib/net6.0/zh-Hans/Microsoft.VisualStudio.Validation.resources.dll": {
-            "locale": "zh-Hans"
+            "locale": "zh-Hans",
+            "localPath": "zh-Hans/Microsoft.VisualStudio.Validation.resources.dll"
           },
           "lib/net6.0/zh-Hant/Microsoft.VisualStudio.Validation.resources.dll": {
-            "locale": "zh-Hant"
+            "locale": "zh-Hant",
+            "localPath": "zh-Hant/Microsoft.VisualStudio.Validation.resources.dll"
           }
         }
       },
@@ -832,7 +911,8 @@
         "runtime": {
           "lib/net8.0/Nerdbank.Streams.dll": {
             "assemblyVersion": "2.12.0.0",
-            "fileVersion": "2.12.87.45167"
+            "fileVersion": "2.12.87.45167",
+            "localPath": "Nerdbank.Streams.dll"
           }
         }
       },
@@ -840,7 +920,8 @@
         "runtime": {
           "lib/net6.0/Newtonsoft.Json.dll": {
             "assemblyVersion": "13.0.0.0",
-            "fileVersion": "13.0.3.27908"
+            "fileVersion": "13.0.3.27908",
+            "localPath": "Newtonsoft.Json.dll"
           }
         }
       },
@@ -848,7 +929,8 @@
         "runtime": {
           "lib/net8.0/Polly.Core.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.6.3.4893"
+            "fileVersion": "8.6.3.4893",
+            "localPath": "Polly.Core.dll"
           }
         }
       },
@@ -859,7 +941,8 @@
         "runtime": {
           "lib/net5.0/Semver.dll": {
             "assemblyVersion": "3.0.0.0",
-            "fileVersion": "3.0.0.0"
+            "fileVersion": "3.0.0.0",
+            "localPath": "Semver.dll"
           }
         }
       },
@@ -874,48 +957,62 @@
         "runtime": {
           "lib/net8.0/StreamJsonRpc.dll": {
             "assemblyVersion": "2.22.0.0",
-            "fileVersion": "2.22.11.52697"
+            "fileVersion": "2.22.11.52697",
+            "localPath": "StreamJsonRpc.dll"
           }
         },
         "resources": {
           "lib/net8.0/cs/StreamJsonRpc.resources.dll": {
-            "locale": "cs"
+            "locale": "cs",
+            "localPath": "cs/StreamJsonRpc.resources.dll"
           },
           "lib/net8.0/de/StreamJsonRpc.resources.dll": {
-            "locale": "de"
+            "locale": "de",
+            "localPath": "de/StreamJsonRpc.resources.dll"
           },
           "lib/net8.0/es/StreamJsonRpc.resources.dll": {
-            "locale": "es"
+            "locale": "es",
+            "localPath": "es/StreamJsonRpc.resources.dll"
           },
           "lib/net8.0/fr/StreamJsonRpc.resources.dll": {
-            "locale": "fr"
+            "locale": "fr",
+            "localPath": "fr/StreamJsonRpc.resources.dll"
           },
           "lib/net8.0/it/StreamJsonRpc.resources.dll": {
-            "locale": "it"
+            "locale": "it",
+            "localPath": "it/StreamJsonRpc.resources.dll"
           },
           "lib/net8.0/ja/StreamJsonRpc.resources.dll": {
-            "locale": "ja"
+            "locale": "ja",
+            "localPath": "ja/StreamJsonRpc.resources.dll"
           },
           "lib/net8.0/ko/StreamJsonRpc.resources.dll": {
-            "locale": "ko"
+            "locale": "ko",
+            "localPath": "ko/StreamJsonRpc.resources.dll"
           },
           "lib/net8.0/pl/StreamJsonRpc.resources.dll": {
-            "locale": "pl"
+            "locale": "pl",
+            "localPath": "pl/StreamJsonRpc.resources.dll"
           },
           "lib/net8.0/pt-BR/StreamJsonRpc.resources.dll": {
-            "locale": "pt-BR"
+            "locale": "pt-BR",
+            "localPath": "pt-BR/StreamJsonRpc.resources.dll"
           },
           "lib/net8.0/ru/StreamJsonRpc.resources.dll": {
-            "locale": "ru"
+            "locale": "ru",
+            "localPath": "ru/StreamJsonRpc.resources.dll"
           },
           "lib/net8.0/tr/StreamJsonRpc.resources.dll": {
-            "locale": "tr"
+            "locale": "tr",
+            "localPath": "tr/StreamJsonRpc.resources.dll"
           },
           "lib/net8.0/zh-Hans/StreamJsonRpc.resources.dll": {
-            "locale": "zh-Hans"
+            "locale": "zh-Hans",
+            "localPath": "zh-Hans/StreamJsonRpc.resources.dll"
           },
           "lib/net8.0/zh-Hant/StreamJsonRpc.resources.dll": {
-            "locale": "zh-Hant"
+            "locale": "zh-Hant",
+            "localPath": "zh-Hant/StreamJsonRpc.resources.dll"
           }
         }
       },
@@ -923,24 +1020,17 @@
         "runtime": {
           "lib/net9.0/System.Diagnostics.EventLog.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "System.Diagnostics.EventLog.dll"
           }
         },
         "runtimeTargets": {
-<<<<<<< HEAD
-=======
-          "runtimes/win/lib/net9.0/System.Diagnostics.EventLog.Messages.dll": {
-            "rid": "win",
-            "assetType": "runtime",
-            "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
-          },
->>>>>>> d87782b (init update)
           "runtimes/win/lib/net9.0/System.Diagnostics.EventLog.dll": {
             "rid": "win",
             "assetType": "runtime",
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.925.41916"
+            "fileVersion": "9.0.925.41916",
+            "localPath": "runtimes/win/lib/net9.0/System.Diagnostics.EventLog.dll"
           }
         }
       },
@@ -948,7 +1038,8 @@
         "runtime": {
           "lib/net9.0/System.IO.Hashing.dll": {
             "assemblyVersion": "9.0.0.8",
-            "fileVersion": "9.0.825.36511"
+            "fileVersion": "9.0.825.36511",
+            "localPath": "System.IO.Hashing.dll"
           }
         }
       },
@@ -956,7 +1047,8 @@
         "runtime": {
           "lib/net8.0/YamlDotNet.dll": {
             "assemblyVersion": "16.0.0.0",
-            "fileVersion": "16.3.0.0"
+            "fileVersion": "16.3.0.0",
+            "localPath": "YamlDotNet.dll"
           }
         }
       }
@@ -982,21 +1074,12 @@
       "path": "aspire.hosting.apphost/9.5.1",
       "hashPath": "aspire.hosting.apphost.9.5.1.nupkg.sha512"
     },
-<<<<<<< HEAD
     "AspireMobile.Hosting/0.7.98-beta-g17912f816c": {
       "type": "package",
       "serviceable": true,
       "sha512": "sha512-zg0SEdRiWoxjoqKQvOpEkWJpp6hfY1Z4zlelTbphG3Zly+wIQbMwdlEjI3K2NJJnT0jlSPaQf+6wi4gTBzgGYA==",
       "path": "aspiremobile.hosting/0.7.98-beta-g17912f816c",
       "hashPath": "aspiremobile.hosting.0.7.98-beta-g17912f816c.nupkg.sha512"
-=======
-    "AspireMobile.Hosting/0.7.130-beta": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-RyaFybtf1VVkIamJVu/nvLamnwPR7bI/kW1k7ND1+NPqYxlnFa+Ec4GrtSuwJ8Tv+gp0ZaNoi3CviV5/tK46kw==",
-      "path": "aspiremobile.hosting/0.7.130-beta",
-      "hashPath": "aspiremobile.hosting.0.7.130-beta.nupkg.sha512"
->>>>>>> d87782b (init update)
     },
     "AspNetCore.HealthChecks.Uris/9.0.0": {
       "type": "package",

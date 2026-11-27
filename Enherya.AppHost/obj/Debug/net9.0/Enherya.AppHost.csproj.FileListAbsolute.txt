@@ -266,3 +266,4 @@ C:\Projects\Repos\Enherya.Maui.Aspire\Enherya.AppHost\obj\Debug\net9.0\ref\Enher
 /Users/liny/Documents/Projects/Repos/Enherya.Maui.Aspire/Enherya.AppHost/obj/Debug/net9.0/Enherya.AppHost.genruntimeconfig.cache
 /Users/liny/Documents/Projects/Repos/Enherya.Maui.Aspire/Enherya.AppHost/obj/Debug/net9.0/ref/Enherya.AppHost.dll
 >>>>>>> d87782b (init update)
+C:\Projects\Repos\Enherya.Maui.Aspire\Enherya.AppHost\bin\Debug\net9.0\Enherya.AppHost.runtimeconfig.dev.json
