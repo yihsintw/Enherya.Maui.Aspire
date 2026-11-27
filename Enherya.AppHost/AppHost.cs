@@ -22,5 +22,5 @@ builder.AddMobileProject(
 
 // No changes needed here unless you are trying to reference ASP.NET Core runtime packs from the MAUI project.
 // Ensure EnheryaMaui does not reference Microsoft.AspNetCore.App or use ASP.NET Core-specific APIs.
-
+// add note
 builder.Build().Run();
