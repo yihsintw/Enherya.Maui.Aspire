@@ -33,7 +33,6 @@
         },
         "frameworks": {
           "net9.0": {
-            "framework": "net9.0",
             "targetAlias": "net9.0",
             "projectReferences": {}
           }
@@ -42,59 +41,22 @@
           "warnAsError": [
             "NU1605"
           ]
-        },
-        "restoreAuditProperties": {
-          "enableAudit": "true",
-          "auditLevel": "low",
-          "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "11.0.100"
+        }
       },
       "frameworks": {
         "net9.0": {
-          "framework": "net9.0",
           "targetAlias": "net9.0",
-          "dependencies": {
-            "Aspire.Dashboard.Sdk.win-arm64": {
-              "target": "Package",
-              "version": "[9.5.1, )",
-              "autoReferenced": true
-            },
-            "Aspire.Hosting": {
-              "target": "Package",
-              "version": "[9.5.1, )"
-            },
-            "Aspire.Hosting.AppHost": {
-              "target": "Package",
-              "version": "[9.5.1, )"
-            },
-            "Aspire.Hosting.Orchestration.win-arm64": {
-              "target": "Package",
-              "version": "[9.5.1, )",
-              "autoReferenced": true
-            },
-            "AspireMobile.Hosting": {
-              "target": "Package",
-              "version": "[0.7.98-beta-g17912f816c, )"
-            }
-          },
           "imports": [
             "net461",
             "net462",
             "net47",
             "net471",
             "net472",
-            "net48",
-            "net481"
+            "net48"
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.416\\RuntimeIdentifierGraph.json"
         }
       }
     }
