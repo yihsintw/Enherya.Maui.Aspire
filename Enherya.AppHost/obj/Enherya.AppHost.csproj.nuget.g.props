@@ -7,14 +7,21 @@
     <NuGetPackageRoot Condition=" '$(NuGetPackageRoot)' == '' ">$(UserProfile)\.nuget\packages\</NuGetPackageRoot>
     <NuGetPackageFolders Condition=" '$(NuGetPackageFolders)' == '' ">C:\Users\liny\.nuget\packages\;C:\Program Files (x86)\Microsoft Visual Studio\Shared\NuGetPackages;C:\Program Files (x86)\Microsoft\Xamarin\NuGet\</NuGetPackageFolders>
     <NuGetProjectStyle Condition=" '$(NuGetProjectStyle)' == '' ">PackageReference</NuGetProjectStyle>
-    <NuGetToolVersion Condition=" '$(NuGetToolVersion)' == '' ">5.11.7</NuGetToolVersion>
+    <NuGetToolVersion Condition=" '$(NuGetToolVersion)' == '' ">7.0.0</NuGetToolVersion>
   </PropertyGroup>
   <ItemGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
     <SourceRoot Include="C:\Users\liny\.nuget\packages\" />
     <SourceRoot Include="C:\Program Files (x86)\Microsoft Visual Studio\Shared\NuGetPackages\" />
     <SourceRoot Include="C:\Program Files (x86)\Microsoft\Xamarin\NuGet\" />
   </ItemGroup>
-  <PropertyGroup>
-    <MSBuildAllProjects>$(MSBuildAllProjects);$(MSBuildThisFileFullPath)</MSBuildAllProjects>
+  <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <Import Project="$(NuGetPackageRoot)microsoft.extensions.configuration.usersecrets\9.0.9\buildTransitive\net8.0\Microsoft.Extensions.Configuration.UserSecrets.props" Condition="Exists('$(NuGetPackageRoot)microsoft.extensions.configuration.usersecrets\9.0.9\buildTransitive\net8.0\Microsoft.Extensions.Configuration.UserSecrets.props')" />
+    <Import Project="$(NuGetPackageRoot)aspire.hosting.apphost\9.5.1\build\Aspire.Hosting.AppHost.props" Condition="Exists('$(NuGetPackageRoot)aspire.hosting.apphost\9.5.1\build\Aspire.Hosting.AppHost.props')" />
+    <Import Project="$(NuGetPackageRoot)aspire.dashboard.sdk.win-arm64\9.5.1\buildTransitive\Aspire.Dashboard.Sdk.win-arm64.props" Condition="Exists('$(NuGetPackageRoot)aspire.dashboard.sdk.win-arm64\9.5.1\buildTransitive\Aspire.Dashboard.Sdk.win-arm64.props')" />
+  </ImportGroup>
+  <PropertyGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <PkgGrpc_Tools Condition=" '$(PkgGrpc_Tools)' == '' ">C:\Users\liny\.nuget\packages\grpc.tools\2.72.0</PkgGrpc_Tools>
+    <PkgAspire_Hosting_Orchestration_win-arm64 Condition=" '$(PkgAspire_Hosting_Orchestration_win-arm64)' == '' ">C:\Users\liny\.nuget\packages\aspire.hosting.orchestration.win-arm64\9.5.1</PkgAspire_Hosting_Orchestration_win-arm64>
+    <PkgAspire_Dashboard_Sdk_win-arm64 Condition=" '$(PkgAspire_Dashboard_Sdk_win-arm64)' == '' ">C:\Users\liny\.nuget\packages\aspire.dashboard.sdk.win-arm64\9.5.1</PkgAspire_Dashboard_Sdk_win-arm64>
   </PropertyGroup>
 </Project>

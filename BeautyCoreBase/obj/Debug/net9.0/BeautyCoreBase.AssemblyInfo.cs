@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BeautyCoreBase")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+be27455a1fd070f84587d492aca80e0add77ef5b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5624e6652da5670c6911cb990c0f3574e2d08fc9")]
 [assembly: System.Reflection.AssemblyProductAttribute("BeautyCoreBase")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BeautyCoreBase")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
