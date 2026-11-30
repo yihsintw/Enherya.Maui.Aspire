@@ -340,3 +340,4 @@ C:\Projects\Repos\Enherya.Maui.Aspire\EnheryaWebApi\obj\Debug\net9.0\refint\Enhe
 C:\Projects\Repos\Enherya.Maui.Aspire\EnheryaWebApi\obj\Debug\net9.0\EnheryaWebApi.pdb
 C:\Projects\Repos\Enherya.Maui.Aspire\EnheryaWebApi\obj\Debug\net9.0\EnheryaWebApi.genruntimeconfig.cache
 C:\Projects\Repos\Enherya.Maui.Aspire\EnheryaWebApi\obj\Debug\net9.0\ref\EnheryaWebApi.dll
+C:\Projects\Repos\Enherya.Maui.Aspire\EnheryaWebApi\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt

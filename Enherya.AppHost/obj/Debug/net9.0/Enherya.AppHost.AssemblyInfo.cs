@@ -11,10 +11,22 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("8b6592a7-39e6-4c97-82da-0c04d002edf8")]
+[assembly: System.Reflection.AssemblyMetadata("dcpclipath", "C:\\Users\\liny\\.nuget\\packages\\aspire.hosting.orchestration.win-arm64\\9.5.1\\tools\\" +
+    "dcp.exe")]
+[assembly: System.Reflection.AssemblyMetadata("dcpextensionpaths", "C:\\Users\\liny\\.nuget\\packages\\aspire.hosting.orchestration.win-arm64\\9.5.1\\tools\\" +
+    "ext\\")]
+[assembly: System.Reflection.AssemblyMetadata("dcpbinpath", "C:\\Users\\liny\\.nuget\\packages\\aspire.hosting.orchestration.win-arm64\\9.5.1\\tools\\" +
+    "ext\\bin\\")]
+[assembly: System.Reflection.AssemblyMetadata("apphostprojectpath", "C:\\Projects\\Repos\\Enherya.Maui.Aspire\\Enherya.AppHost")]
+[assembly: System.Reflection.AssemblyMetadata("apphostprojectname", "Enherya.AppHost.csproj")]
+[assembly: System.Reflection.AssemblyMetadata("aspiredashboardpath", "C:\\Users\\liny\\.nuget\\packages\\aspire.dashboard.sdk.win-arm64\\9.5.1\\tools\\Aspire.D" +
+    "ashboard.exe")]
+[assembly: System.Reflection.AssemblyMetadataAttribute("apphostprojectbaseintermediateoutputpath", "C:\\Projects\\Repos\\Enherya.Maui.Aspire\\Enherya.AppHost\\obj\\")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("Enherya.AppHost")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+be27455a1fd070f84587d492aca80e0add77ef5b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5624e6652da5670c6911cb990c0f3574e2d08fc9")]
 [assembly: System.Reflection.AssemblyProductAttribute("Enherya.AppHost")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Enherya.AppHost")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
